@@ -1,0 +1,35 @@
+{
+  "id": "react-vite-netlify",
+  "title": "React + Vite on Netlify",
+  "framework": "React",
+  "language": "JavaScript",
+  "platform": "Netlify",
+  "kind": "static",
+  "difficulty": "beginner",
+  "description": "Minimal React example for Netlify; includes source, local instructions and deployment configuration notes.",
+  "updated": "2026-12-22",
+  "files": [
+    "README.md",
+    "index.html",
+    "netlify.toml",
+    "package.json",
+    "src.jsx"
+  ],
+  "install": "npm install",
+  "run": "npm run build\nnpm run preview",
+  "deploy": "Import the project and use the included netlify.toml.",
+  "checks": "Open preview, click Count and test a direct /details route after hosting. Generate and commit a reviewed lockfile before CI or production.",
+  "officialDocumentation": [
+    "https://docs.netlify.com/",
+    "https://vite.dev/guide/static-deploy"
+  ],
+  "relatedTroubleshooting": [
+    "spa-refresh-404",
+    "output-directory",
+    "node-engine"
+  ],
+  "verification": {
+    "status": "unverified",
+    "evidence": []
+  }
+}

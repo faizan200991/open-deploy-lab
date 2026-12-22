@@ -1,0 +1,15 @@
+{
+  "id": "streamlit",
+  "title": "Streamlit Community Cloud",
+  "types": [
+    "data-app"
+  ],
+  "description": "GitHub-based Streamlit app deployment with service resource limits.",
+  "pricing": "Check official terms and current quotas before deployment. No free-tier or commercial-use guarantee.",
+  "officialDocumentation": [
+    "https://docs.streamlit.io/deploy/streamlit-community-cloud",
+    "https://docs.streamlit.io/deploy/streamlit-community-cloud/status"
+  ],
+  "updated": "2026-12-22",
+  "status": "reference"
+}

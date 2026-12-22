@@ -1,0 +1,2 @@
+import fs from 'node:fs';import path from 'node:path';import {execFileSync} from 'node:child_process';import {root} from './catalog.mjs';
+for(const folder of ['scripts','assets','bin','tests'])for(const file of fs.readdirSync(path.join(root,folder)).filter(x=>x.endsWith('.mjs')))execFileSync(process.execPath,['--check',path.join(root,folder,file)],{stdio:'inherit'});console.log('JavaScript syntax checks passed (not ESLint).');

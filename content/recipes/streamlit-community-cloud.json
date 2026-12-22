@@ -1,0 +1,32 @@
+{
+  "id": "streamlit-community-cloud",
+  "title": "Streamlit on Community Cloud",
+  "framework": "Streamlit",
+  "language": "Python",
+  "platform": "Streamlit Community Cloud",
+  "kind": "data-app",
+  "difficulty": "beginner",
+  "description": "Minimal Streamlit example for Streamlit Community Cloud; includes source, local instructions and deployment configuration notes.",
+  "updated": "2026-12-22",
+  "files": [
+    "README.md",
+    "app.py",
+    "requirements.txt"
+  ],
+  "install": "python -m pip install -r requirements.txt",
+  "run": "python -m streamlit run app.py",
+  "deploy": "Connect a GitHub repository in Community Cloud, select recipes/streamlit-community-cloud/app.py and review dependency detection and usage limits.",
+  "checks": "Open the local URL and verify the chart renders.",
+  "officialDocumentation": [
+    "https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy",
+    "https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/app-dependencies"
+  ],
+  "relatedTroubleshooting": [
+    "python-install",
+    "python-runtime"
+  ],
+  "verification": {
+    "status": "unverified",
+    "evidence": []
+  }
+}

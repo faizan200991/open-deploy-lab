@@ -1,0 +1,14 @@
+{
+  "id": "gunicorn-start",
+  "title": "Gunicorn startup fails",
+  "message": "Worker failed to boot",
+  "cause": "An import, configuration, dependency or worker startup exception occurred.",
+  "fix": "Read the first traceback, test importing the app, check required dependencies and start via Gunicorn on a supported Unix environment.",
+  "reproduction": "Start gunicorn with an invalid module or missing dependency",
+  "expected": "The original failure no longer occurs and the relevant build or runtime smoke test passes.",
+  "status": "unverified",
+  "officialDocumentation": [
+    "https://docs.gunicorn.org/en/stable/settings.html"
+  ],
+  "updated": "2026-12-22"
+}

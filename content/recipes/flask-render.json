@@ -1,0 +1,42 @@
+{
+  "id": "flask-render",
+  "title": "Flask API on Render",
+  "framework": "Flask",
+  "language": "Python",
+  "platform": "Render",
+  "kind": "server",
+  "difficulty": "intermediate",
+  "description": "Minimal Flask example for Render; includes source, local instructions and deployment configuration notes.",
+  "updated": "2026-12-22",
+  "files": [
+    "README.md",
+    "app.py",
+    "requirements.txt"
+  ],
+  "install": "python -m venv .venv\n# Activate the environment, then:\npython -m pip install -r requirements.txt",
+  "run": "gunicorn app:app --bind 0.0.0.0:3000",
+  "deploy": "Render web service: root recipes/flask-render, build pip install -r requirements.txt, start gunicorn app:app --bind 0.0.0.0:$PORT. Gunicorn requires Unix/WSL.",
+  "checks": "GET /health should return {\"status\":\"ok\"}. Prior preview reports a local check; not independently rerun in this revision.",
+  "officialDocumentation": [
+    "https://render.com/docs/deploy-flask",
+    "https://render.com/docs/web-services"
+  ],
+  "relatedTroubleshooting": [
+    "port-binding",
+    "missing-env"
+  ],
+  "verification": {
+    "status": "unverified",
+    "evidence": []
+  },
+  "priorReportedEvidence": [
+    {
+      "date": "2026-12-22T14:14:54.148Z",
+      "runtime": "Python 3.12.3",
+      "os": "linux",
+      "command": "gunicorn app:app",
+      "check": "GET /health",
+      "result": "passed"
+    }
+  ]
+}

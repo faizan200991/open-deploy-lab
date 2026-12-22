@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.pyc
+.next/
+.astro/
+.env
+.env.*
+!.env.example
+.vercel/
+coverage/
+*.log
+.DS_Store

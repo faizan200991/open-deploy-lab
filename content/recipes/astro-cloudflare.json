@@ -1,0 +1,32 @@
+{
+  "id": "astro-cloudflare",
+  "title": "Astro static site on Cloudflare Pages",
+  "framework": "Astro",
+  "language": "JavaScript",
+  "platform": "Cloudflare Pages",
+  "kind": "static",
+  "difficulty": "beginner",
+  "description": "Minimal Astro example for Cloudflare Pages; includes source, local instructions and deployment configuration notes.",
+  "updated": "2026-12-22",
+  "files": [
+    "README.md",
+    "package.json",
+    "src/pages/index.astro"
+  ],
+  "install": "npm install",
+  "run": "npm run build\nnpm run preview",
+  "deploy": "Existing Pages project: build npm run build, output dist. New projects should assess Workers guidance.",
+  "checks": "Open generated static page; review runtime and dependency advisory requirements before deployment.",
+  "officialDocumentation": [
+    "https://developers.cloudflare.com/pages/configuration/build-configuration/",
+    "https://docs.astro.build/en/guides/deploy/cloudflare/"
+  ],
+  "relatedTroubleshooting": [
+    "output-directory",
+    "node-engine"
+  ],
+  "verification": {
+    "status": "unverified",
+    "evidence": []
+  }
+}

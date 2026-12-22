@@ -1,0 +1,14 @@
+{
+  "id": "dependabot-conflict",
+  "title": "Dependabot PR merge conflict",
+  "message": "Pull request has merge conflicts",
+  "cause": "Another merged PR changed adjacent lines or the same dependency manifest.",
+  "fix": "Ask Dependabot to rebase or recreate the PR, inspect the new diff and rerun CI before merging. Do not force merge.",
+  "reproduction": "Open overlapping dependency update branches and merge one first",
+  "expected": "The original failure no longer occurs and the relevant build or runtime smoke test passes.",
+  "status": "unverified",
+  "officialDocumentation": [
+    "https://docs.github.com/en/code-security/dependabot/working-with-dependabot/managing-pull-requests-for-dependency-updates"
+  ],
+  "updated": "2026-12-22"
+}

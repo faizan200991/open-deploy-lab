@@ -1,0 +1,14 @@
+{
+  "id": "port-binding",
+  "title": "Server fails to bind to PORT",
+  "message": "No open ports detected",
+  "cause": "A hosting platform assigns a port but the app uses another port or binds only to loopback.",
+  "fix": "Read PORT in the application, bind 0.0.0.0 in the hosting environment, configure /health and check logs.",
+  "reproduction": "Start a web service on a different port than the assigned one",
+  "expected": "The original failure no longer occurs and the relevant build or runtime smoke test passes.",
+  "status": "unverified",
+  "officialDocumentation": [
+    "https://render.com/docs/web-services"
+  ],
+  "updated": "2026-12-22"
+}

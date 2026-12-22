@@ -1,0 +1,16 @@
+{
+  "id": "vercel",
+  "title": "Vercel",
+  "types": [
+    "static",
+    "server"
+  ],
+  "description": "Framework builds and supported functions; conventional long-running servers are not assumed.",
+  "pricing": "Check official terms and current quotas before deployment. No free-tier or commercial-use guarantee.",
+  "officialDocumentation": [
+    "https://vercel.com/docs/frameworks",
+    "https://vercel.com/pricing"
+  ],
+  "updated": "2026-12-22",
+  "status": "reference"
+}

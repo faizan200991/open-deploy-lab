@@ -1,0 +1,1225 @@
+[
+  {
+    "id": "ODL-01",
+    "title": "Add SvelteKit deployment recipe",
+    "motivation": "Developers need a minimal SvelteKit example targeting Vercel, with evidence and limitations.",
+    "acceptanceCriteria": [
+      "Add isolated runnable source and catalog metadata; use an existing platform record or introduce a sourced one if needed.",
+      "Include current official Vercel references, dependency locks where supported, commands and relevant limitations.",
+      "Run and record route and server response; do not claim live verification without a tested deployment."
+    ],
+    "files": [
+      "recipes/",
+      "content/recipes/",
+      "content/platforms/"
+    ],
+    "labels": [
+      "new-recipe",
+      "help wanted",
+      "difficulty: intermediate",
+      "priority: medium"
+    ],
+    "difficulty": "intermediate",
+    "priority": "medium",
+    "milestone": "MVP 1 - Community and Catalog Expansion",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-02",
+    "title": "Add Vue + Vite deployment recipe",
+    "motivation": "Developers need a minimal Vue example targeting Netlify, with evidence and limitations.",
+    "acceptanceCriteria": [
+      "Add isolated runnable source and catalog metadata; use an existing platform record or introduce a sourced one if needed.",
+      "Include current official Netlify references, dependency locks where supported, commands and relevant limitations.",
+      "Run and record counter and deep route; do not claim live verification without a tested deployment."
+    ],
+    "files": [
+      "recipes/",
+      "content/recipes/",
+      "content/platforms/"
+    ],
+    "labels": [
+      "new-recipe",
+      "help wanted",
+      "difficulty: intermediate",
+      "priority: medium"
+    ],
+    "difficulty": "intermediate",
+    "priority": "medium",
+    "milestone": "MVP 1 - Community and Catalog Expansion",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-03",
+    "title": "Add Nuxt deployment recipe",
+    "motivation": "Developers need a minimal Nuxt example targeting Vercel, with evidence and limitations.",
+    "acceptanceCriteria": [
+      "Add isolated runnable source and catalog metadata; use an existing platform record or introduce a sourced one if needed.",
+      "Include current official Vercel references, dependency locks where supported, commands and relevant limitations.",
+      "Run and record SSR page and API response; do not claim live verification without a tested deployment."
+    ],
+    "files": [
+      "recipes/",
+      "content/recipes/",
+      "content/platforms/"
+    ],
+    "labels": [
+      "new-recipe",
+      "help wanted",
+      "difficulty: intermediate",
+      "priority: medium"
+    ],
+    "difficulty": "intermediate",
+    "priority": "medium",
+    "milestone": "MVP 1 - Community and Catalog Expansion",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-04",
+    "title": "Add Angular deployment recipe",
+    "motivation": "Developers need a minimal Angular example targeting Firebase Hosting, with evidence and limitations.",
+    "acceptanceCriteria": [
+      "Add isolated runnable source and catalog metadata; use an existing platform record or introduce a sourced one if needed.",
+      "Include current official Firebase Hosting references, dependency locks where supported, commands and relevant limitations.",
+      "Run and record production output and deep route; do not claim live verification without a tested deployment."
+    ],
+    "files": [
+      "recipes/",
+      "content/recipes/",
+      "content/platforms/"
+    ],
+    "labels": [
+      "new-recipe",
+      "help wanted",
+      "difficulty: intermediate",
+      "priority: medium"
+    ],
+    "difficulty": "intermediate",
+    "priority": "medium",
+    "milestone": "MVP 1 - Community and Catalog Expansion",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-05",
+    "title": "Add React + Vite on GitHub Pages deployment recipe",
+    "motivation": "Developers need a minimal React example targeting GitHub Pages, with evidence and limitations.",
+    "acceptanceCriteria": [
+      "Add isolated runnable source and catalog metadata; use an existing platform record or introduce a sourced one if needed.",
+      "Include current official GitHub Pages references, dependency locks where supported, commands and relevant limitations.",
+      "Run and record project base path and asset URLs; do not claim live verification without a tested deployment."
+    ],
+    "files": [
+      "recipes/",
+      "content/recipes/",
+      "content/platforms/"
+    ],
+    "labels": [
+      "new-recipe",
+      "help wanted",
+      "difficulty: intermediate",
+      "priority: medium"
+    ],
+    "difficulty": "intermediate",
+    "priority": "medium",
+    "milestone": "MVP 1 - Community and Catalog Expansion",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-06",
+    "title": "Add Astro on GitHub Pages deployment recipe",
+    "motivation": "Developers need a minimal Astro example targeting GitHub Pages, with evidence and limitations.",
+    "acceptanceCriteria": [
+      "Add isolated runnable source and catalog metadata; use an existing platform record or introduce a sourced one if needed.",
+      "Include current official GitHub Pages references, dependency locks where supported, commands and relevant limitations.",
+      "Run and record static page and base path; do not claim live verification without a tested deployment."
+    ],
+    "files": [
+      "recipes/",
+      "content/recipes/",
+      "content/platforms/"
+    ],
+    "labels": [
+      "new-recipe",
+      "help wanted",
+      "difficulty: intermediate",
+      "priority: medium"
+    ],
+    "difficulty": "intermediate",
+    "priority": "medium",
+    "milestone": "MVP 1 - Community and Catalog Expansion",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-07",
+    "title": "Add Django deployment recipe",
+    "motivation": "Developers need a minimal Django example targeting Render, with evidence and limitations.",
+    "acceptanceCriteria": [
+      "Add isolated runnable source and catalog metadata; use an existing platform record or introduce a sourced one if needed.",
+      "Include current official Render references, dependency locks where supported, commands and relevant limitations.",
+      "Run and record health route and static collection; do not claim live verification without a tested deployment."
+    ],
+    "files": [
+      "recipes/",
+      "content/recipes/",
+      "content/platforms/"
+    ],
+    "labels": [
+      "new-recipe",
+      "help wanted",
+      "difficulty: intermediate",
+      "priority: medium"
+    ],
+    "difficulty": "intermediate",
+    "priority": "medium",
+    "milestone": "MVP 1 - Community and Catalog Expansion",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-08",
+    "title": "Add Laravel deployment recipe",
+    "motivation": "Developers need a minimal Laravel example targeting self-hosted Docker, with evidence and limitations.",
+    "acceptanceCriteria": [
+      "Add isolated runnable source and catalog metadata; use an existing platform record or introduce a sourced one if needed.",
+      "Include current official self-hosted Docker references, dependency locks where supported, commands and relevant limitations.",
+      "Run and record HTTP health route; do not claim live verification without a tested deployment."
+    ],
+    "files": [
+      "recipes/",
+      "content/recipes/",
+      "content/platforms/"
+    ],
+    "labels": [
+      "new-recipe",
+      "help wanted",
+      "difficulty: intermediate",
+      "priority: medium"
+    ],
+    "difficulty": "intermediate",
+    "priority": "medium",
+    "milestone": "MVP 1 - Community and Catalog Expansion",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-09",
+    "title": "Add Go HTTP API deployment recipe",
+    "motivation": "Developers need a minimal Go example targeting Render, with evidence and limitations.",
+    "acceptanceCriteria": [
+      "Add isolated runnable source and catalog metadata; use an existing platform record or introduce a sourced one if needed.",
+      "Include current official Render references, dependency locks where supported, commands and relevant limitations.",
+      "Run and record HTTP health response; do not claim live verification without a tested deployment."
+    ],
+    "files": [
+      "recipes/",
+      "content/recipes/",
+      "content/platforms/"
+    ],
+    "labels": [
+      "new-recipe",
+      "help wanted",
+      "difficulty: intermediate",
+      "priority: medium"
+    ],
+    "difficulty": "intermediate",
+    "priority": "medium",
+    "milestone": "MVP 1 - Community and Catalog Expansion",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-10",
+    "title": "Add Rust web API deployment recipe",
+    "motivation": "Developers need a minimal Rust example targeting Docker, with evidence and limitations.",
+    "acceptanceCriteria": [
+      "Add isolated runnable source and catalog metadata; use an existing platform record or introduce a sourced one if needed.",
+      "Include current official Docker references, dependency locks where supported, commands and relevant limitations.",
+      "Run and record container health response; do not claim live verification without a tested deployment."
+    ],
+    "files": [
+      "recipes/",
+      "content/recipes/",
+      "content/platforms/"
+    ],
+    "labels": [
+      "new-recipe",
+      "help wanted",
+      "difficulty: intermediate",
+      "priority: medium"
+    ],
+    "difficulty": "intermediate",
+    "priority": "medium",
+    "milestone": "MVP 1 - Community and Catalog Expansion",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-11",
+    "title": "Add Spring Boot deployment recipe",
+    "motivation": "Developers need a minimal Spring Boot example targeting Render, with evidence and limitations.",
+    "acceptanceCriteria": [
+      "Add isolated runnable source and catalog metadata; use an existing platform record or introduce a sourced one if needed.",
+      "Include current official Render references, dependency locks where supported, commands and relevant limitations.",
+      "Run and record health route and assigned PORT; do not claim live verification without a tested deployment."
+    ],
+    "files": [
+      "recipes/",
+      "content/recipes/",
+      "content/platforms/"
+    ],
+    "labels": [
+      "new-recipe",
+      "help wanted",
+      "difficulty: intermediate",
+      "priority: medium"
+    ],
+    "difficulty": "intermediate",
+    "priority": "medium",
+    "milestone": "MVP 1 - Community and Catalog Expansion",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-12",
+    "title": "Add Express on Railway deployment recipe",
+    "motivation": "Developers need a minimal Express example targeting Railway, with evidence and limitations.",
+    "acceptanceCriteria": [
+      "Add isolated runnable source and catalog metadata; use an existing platform record or introduce a sourced one if needed.",
+      "Include current official Railway references, dependency locks where supported, commands and relevant limitations.",
+      "Run and record PORT and health response; do not claim live verification without a tested deployment."
+    ],
+    "files": [
+      "recipes/",
+      "content/recipes/",
+      "content/platforms/"
+    ],
+    "labels": [
+      "new-recipe",
+      "help wanted",
+      "difficulty: intermediate",
+      "priority: medium"
+    ],
+    "difficulty": "intermediate",
+    "priority": "medium",
+    "milestone": "MVP 1 - Community and Catalog Expansion",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-13",
+    "title": "Add FastAPI on Railway deployment recipe",
+    "motivation": "Developers need a minimal FastAPI example targeting Railway, with evidence and limitations.",
+    "acceptanceCriteria": [
+      "Add isolated runnable source and catalog metadata; use an existing platform record or introduce a sourced one if needed.",
+      "Include current official Railway references, dependency locks where supported, commands and relevant limitations.",
+      "Run and record PORT and health response; do not claim live verification without a tested deployment."
+    ],
+    "files": [
+      "recipes/",
+      "content/recipes/",
+      "content/platforms/"
+    ],
+    "labels": [
+      "new-recipe",
+      "help wanted",
+      "difficulty: intermediate",
+      "priority: medium"
+    ],
+    "difficulty": "intermediate",
+    "priority": "medium",
+    "milestone": "MVP 1 - Community and Catalog Expansion",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-14",
+    "title": "Add Next.js on Netlify deployment recipe",
+    "motivation": "Developers need a minimal Next.js example targeting Netlify, with evidence and limitations.",
+    "acceptanceCriteria": [
+      "Add isolated runnable source and catalog metadata; use an existing platform record or introduce a sourced one if needed.",
+      "Include current official Netlify references, dependency locks where supported, commands and relevant limitations.",
+      "Run and record server route behavior; do not claim live verification without a tested deployment."
+    ],
+    "files": [
+      "recipes/",
+      "content/recipes/",
+      "content/platforms/"
+    ],
+    "labels": [
+      "new-recipe",
+      "help wanted",
+      "difficulty: intermediate",
+      "priority: medium"
+    ],
+    "difficulty": "intermediate",
+    "priority": "medium",
+    "milestone": "MVP 1 - Community and Catalog Expansion",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-15",
+    "title": "Add Docker Compose frontend + API deployment recipe",
+    "motivation": "Developers need a minimal React and Express example targeting self-hosted Docker, with evidence and limitations.",
+    "acceptanceCriteria": [
+      "Add isolated runnable source and catalog metadata; use an existing platform record or introduce a sourced one if needed.",
+      "Include current official self-hosted Docker references, dependency locks where supported, commands and relevant limitations.",
+      "Run and record frontend-to-API network request; do not claim live verification without a tested deployment."
+    ],
+    "files": [
+      "recipes/",
+      "content/recipes/",
+      "content/platforms/"
+    ],
+    "labels": [
+      "new-recipe",
+      "help wanted",
+      "difficulty: intermediate",
+      "priority: medium"
+    ],
+    "difficulty": "intermediate",
+    "priority": "medium",
+    "milestone": "MVP 4 - Advanced Deployment Ecosystem",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-16",
+    "title": "Document Case-sensitive file path errors",
+    "motivation": "Linux builds may fail for case mismatches missed on Windows.",
+    "acceptanceCriteria": [
+      "Import a file using incorrect case; demonstrate corrected import.",
+      "Add a troubleshooting JSON record with cause, reproduction, safe fix and official reference.",
+      "Mark illustrative logs and state what was or was not reproduced."
+    ],
+    "files": [
+      "content/troubleshooting/"
+    ],
+    "labels": [
+      "troubleshooting",
+      "documentation",
+      "help wanted",
+      "difficulty: beginner",
+      "priority: medium",
+      "good first issue"
+    ],
+    "difficulty": "beginner",
+    "priority": "medium",
+    "milestone": "MVP 1 - Community and Catalog Expansion",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-17",
+    "title": "Document Python wheel architecture mismatch",
+    "motivation": "Native dependencies may lack a matching wheel.",
+    "acceptanceCriteria": [
+      "Show a safe diagnostic for interpreter and architecture tags.",
+      "Add a troubleshooting JSON record with cause, reproduction, safe fix and official reference.",
+      "Mark illustrative logs and state what was or was not reproduced."
+    ],
+    "files": [
+      "content/troubleshooting/"
+    ],
+    "labels": [
+      "troubleshooting",
+      "documentation",
+      "help wanted",
+      "difficulty: intermediate",
+      "priority: medium"
+    ],
+    "difficulty": "intermediate",
+    "priority": "medium",
+    "milestone": "MVP 1 - Community and Catalog Expansion",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-18",
+    "title": "Document Stale static assets after deploy",
+    "motivation": "Old HTML may request removed hashed bundles.",
+    "acceptanceCriteria": [
+      "Describe cache headers and a two-build reproduction.",
+      "Add a troubleshooting JSON record with cause, reproduction, safe fix and official reference.",
+      "Mark illustrative logs and state what was or was not reproduced."
+    ],
+    "files": [
+      "content/troubleshooting/"
+    ],
+    "labels": [
+      "troubleshooting",
+      "documentation",
+      "help wanted",
+      "difficulty: intermediate",
+      "priority: medium"
+    ],
+    "difficulty": "intermediate",
+    "priority": "medium",
+    "milestone": "MVP 1 - Community and Catalog Expansion",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-19",
+    "title": "Document Reverse proxy upstream mismatch",
+    "motivation": "A proxy may route to an incorrect internal port.",
+    "acceptanceCriteria": [
+      "Include sanitized proxy configuration and a local smoke check.",
+      "Add a troubleshooting JSON record with cause, reproduction, safe fix and official reference.",
+      "Mark illustrative logs and state what was or was not reproduced."
+    ],
+    "files": [
+      "content/troubleshooting/"
+    ],
+    "labels": [
+      "troubleshooting",
+      "documentation",
+      "help wanted",
+      "difficulty: intermediate",
+      "priority: medium"
+    ],
+    "difficulty": "intermediate",
+    "priority": "medium",
+    "milestone": "MVP 1 - Community and Catalog Expansion",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-20",
+    "title": "Document Production environment scope mismatch",
+    "motivation": "Preview and production variables may differ.",
+    "acceptanceCriteria": [
+      "Show a non-secret environment variable example and explain redeployment.",
+      "Add a troubleshooting JSON record with cause, reproduction, safe fix and official reference.",
+      "Mark illustrative logs and state what was or was not reproduced."
+    ],
+    "files": [
+      "content/troubleshooting/"
+    ],
+    "labels": [
+      "troubleshooting",
+      "documentation",
+      "help wanted",
+      "difficulty: beginner",
+      "priority: medium",
+      "good first issue"
+    ],
+    "difficulty": "beginner",
+    "priority": "medium",
+    "milestone": "MVP 1 - Community and Catalog Expansion",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-21",
+    "title": "Document Frontend API URL mismatch",
+    "motivation": "A client may target localhost after deployment.",
+    "acceptanceCriteria": [
+      "Demonstrate public API base URL configuration without secrets.",
+      "Add a troubleshooting JSON record with cause, reproduction, safe fix and official reference.",
+      "Mark illustrative logs and state what was or was not reproduced."
+    ],
+    "files": [
+      "content/troubleshooting/"
+    ],
+    "labels": [
+      "troubleshooting",
+      "documentation",
+      "help wanted",
+      "difficulty: beginner",
+      "priority: medium",
+      "good first issue"
+    ],
+    "difficulty": "beginner",
+    "priority": "medium",
+    "milestone": "MVP 1 - Community and Catalog Expansion",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-22",
+    "title": "Document Container architecture mismatch",
+    "motivation": "Images may target a different CPU architecture.",
+    "acceptanceCriteria": [
+      "Explain image inspect and platform flags without claiming untested builds.",
+      "Add a troubleshooting JSON record with cause, reproduction, safe fix and official reference.",
+      "Mark illustrative logs and state what was or was not reproduced."
+    ],
+    "files": [
+      "content/troubleshooting/"
+    ],
+    "labels": [
+      "troubleshooting",
+      "documentation",
+      "help wanted",
+      "difficulty: intermediate",
+      "priority: medium"
+    ],
+    "difficulty": "intermediate",
+    "priority": "medium",
+    "milestone": "MVP 1 - Community and Catalog Expansion",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-23",
+    "title": "Document GitHub Pages project base path",
+    "motivation": "Subpath sites need correct asset URLs.",
+    "acceptanceCriteria": [
+      "Show root vs project path build output and expected asset requests.",
+      "Add a troubleshooting JSON record with cause, reproduction, safe fix and official reference.",
+      "Mark illustrative logs and state what was or was not reproduced."
+    ],
+    "files": [
+      "content/troubleshooting/"
+    ],
+    "labels": [
+      "troubleshooting",
+      "documentation",
+      "help wanted",
+      "difficulty: beginner",
+      "priority: medium",
+      "good first issue"
+    ],
+    "difficulty": "beginner",
+    "priority": "medium",
+    "milestone": "MVP 1 - Community and Catalog Expansion",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-24",
+    "title": "Document Database connection failures",
+    "motivation": "A deployed app may lack valid network access or configuration.",
+    "acceptanceCriteria": [
+      "Use dummy values and document safe connectivity diagnostics.",
+      "Add a troubleshooting JSON record with cause, reproduction, safe fix and official reference.",
+      "Mark illustrative logs and state what was or was not reproduced."
+    ],
+    "files": [
+      "content/troubleshooting/"
+    ],
+    "labels": [
+      "troubleshooting",
+      "documentation",
+      "help wanted",
+      "difficulty: intermediate",
+      "priority: medium"
+    ],
+    "difficulty": "intermediate",
+    "priority": "medium",
+    "milestone": "MVP 1 - Community and Catalog Expansion",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-25",
+    "title": "Document Build memory limits",
+    "motivation": "Large builds may exceed available memory.",
+    "acceptanceCriteria": [
+      "Document reproducible safe diagnostic steps and provider-specific caveats.",
+      "Add a troubleshooting JSON record with cause, reproduction, safe fix and official reference.",
+      "Mark illustrative logs and state what was or was not reproduced."
+    ],
+    "files": [
+      "content/troubleshooting/"
+    ],
+    "labels": [
+      "troubleshooting",
+      "documentation",
+      "help wanted",
+      "difficulty: intermediate",
+      "priority: medium"
+    ],
+    "difficulty": "intermediate",
+    "priority": "medium",
+    "milestone": "MVP 1 - Community and Catalog Expansion",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-26",
+    "title": "Independently verify react-vite-vercel",
+    "motivation": "The catalog needs independently reproducible results.",
+    "acceptanceCriteria": [
+      "Install the recipe in a clean environment and run build and direct route reload.",
+      "Record date, runtime, lockfile or resolved versions, command, result and limitations.",
+      "Local checks do not justify live status; no paid account required."
+    ],
+    "files": [
+      "recipes/react-vite-vercel/",
+      "content/recipes/react-vite-vercel.json"
+    ],
+    "labels": [
+      "verification",
+      "needs-verification",
+      "help wanted",
+      "difficulty: beginner",
+      "priority: medium",
+      "good first issue"
+    ],
+    "difficulty": "beginner",
+    "priority": "medium",
+    "milestone": "MVP 1 - Community and Catalog Expansion",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-27",
+    "title": "Independently verify react-vite-firebase",
+    "motivation": "The catalog needs independently reproducible results.",
+    "acceptanceCriteria": [
+      "Install the recipe in a clean environment and run build and SPA rewrite behavior.",
+      "Record date, runtime, lockfile or resolved versions, command, result and limitations.",
+      "Local checks do not justify live status; no paid account required."
+    ],
+    "files": [
+      "recipes/react-vite-firebase/",
+      "content/recipes/react-vite-firebase.json"
+    ],
+    "labels": [
+      "verification",
+      "needs-verification",
+      "help wanted",
+      "difficulty: intermediate",
+      "priority: medium"
+    ],
+    "difficulty": "intermediate",
+    "priority": "medium",
+    "milestone": "MVP 1 - Community and Catalog Expansion",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-28",
+    "title": "Independently verify fastapi-render",
+    "motivation": "The catalog needs independently reproducible results.",
+    "acceptanceCriteria": [
+      "Install the recipe in a clean environment and run startup and /health response.",
+      "Record date, runtime, lockfile or resolved versions, command, result and limitations.",
+      "Local checks do not justify live status; no paid account required."
+    ],
+    "files": [
+      "recipes/fastapi-render/",
+      "content/recipes/fastapi-render.json"
+    ],
+    "labels": [
+      "verification",
+      "needs-verification",
+      "help wanted",
+      "difficulty: beginner",
+      "priority: medium",
+      "good first issue"
+    ],
+    "difficulty": "beginner",
+    "priority": "medium",
+    "milestone": "MVP 1 - Community and Catalog Expansion",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-29",
+    "title": "Independently verify streamlit-community-cloud",
+    "motivation": "The catalog needs independently reproducible results.",
+    "acceptanceCriteria": [
+      "Install the recipe in a clean environment and run startup and chart render.",
+      "Record date, runtime, lockfile or resolved versions, command, result and limitations.",
+      "Local checks do not justify live status; no paid account required."
+    ],
+    "files": [
+      "recipes/streamlit-community-cloud/",
+      "content/recipes/streamlit-community-cloud.json"
+    ],
+    "labels": [
+      "verification",
+      "needs-verification",
+      "help wanted",
+      "difficulty: intermediate",
+      "priority: medium"
+    ],
+    "difficulty": "intermediate",
+    "priority": "medium",
+    "milestone": "MVP 1 - Community and Catalog Expansion",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-30",
+    "title": "Expand Node and build-tool compatibility",
+    "motivation": "Developers need bounded and sourced compatibility observations.",
+    "acceptanceCriteria": [
+      "Compare package engines for two supported versions using package metadata.",
+      "Add structured compatibility records with exact scope, date, source and unknown cases.",
+      "Include the command or reference used; avoid generalizing a single observation."
+    ],
+    "files": [
+      "content/compatibility/"
+    ],
+    "labels": [
+      "compatibility",
+      "help wanted",
+      "difficulty: beginner",
+      "priority: medium",
+      "good first issue"
+    ],
+    "difficulty": "beginner",
+    "priority": "medium",
+    "milestone": "MVP 2 - Deployment Intelligence",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-31",
+    "title": "Expand Python dependency compatibility",
+    "motivation": "Developers need bounded and sourced compatibility observations.",
+    "acceptanceCriteria": [
+      "Compare Requires-Python for two recipe dependencies.",
+      "Add structured compatibility records with exact scope, date, source and unknown cases.",
+      "Include the command or reference used; avoid generalizing a single observation."
+    ],
+    "files": [
+      "content/compatibility/"
+    ],
+    "labels": [
+      "compatibility",
+      "help wanted",
+      "difficulty: beginner",
+      "priority: medium",
+      "good first issue"
+    ],
+    "difficulty": "beginner",
+    "priority": "medium",
+    "milestone": "MVP 2 - Deployment Intelligence",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-32",
+    "title": "Expand Docker image platform compatibility",
+    "motivation": "Developers need bounded and sourced compatibility observations.",
+    "acceptanceCriteria": [
+      "Check architecture support and record source/digest.",
+      "Add structured compatibility records with exact scope, date, source and unknown cases.",
+      "Include the command or reference used; avoid generalizing a single observation."
+    ],
+    "files": [
+      "content/compatibility/"
+    ],
+    "labels": [
+      "compatibility",
+      "help wanted",
+      "difficulty: intermediate",
+      "priority: medium"
+    ],
+    "difficulty": "intermediate",
+    "priority": "medium",
+    "milestone": "MVP 2 - Deployment Intelligence",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-33",
+    "title": "Expand GitHub Actions runtime compatibility",
+    "motivation": "Developers need bounded and sourced compatibility observations.",
+    "acceptanceCriteria": [
+      "Compare action runtime requirements and runner support.",
+      "Add structured compatibility records with exact scope, date, source and unknown cases.",
+      "Include the command or reference used; avoid generalizing a single observation."
+    ],
+    "files": [
+      "content/compatibility/"
+    ],
+    "labels": [
+      "compatibility",
+      "help wanted",
+      "difficulty: intermediate",
+      "priority: medium"
+    ],
+    "difficulty": "intermediate",
+    "priority": "medium",
+    "milestone": "MVP 2 - Deployment Intelligence",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-34",
+    "title": "Add Docker Compose configuration generator",
+    "motivation": "Multi-service examples require repeatable configuration.",
+    "acceptanceCriteria": [
+      "Generate a two-service Compose file with explicit network and ports.",
+      "Validate YAML and add invalid-input tests."
+    ],
+    "files": [
+      "assets/logic.mjs",
+      "assets/site.mjs"
+    ],
+    "labels": [
+      "enhancement",
+      "docker",
+      "help wanted",
+      "difficulty: advanced",
+      "priority: medium"
+    ],
+    "difficulty": "advanced",
+    "priority": "medium",
+    "milestone": "MVP 3 - Developer Experience",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-35",
+    "title": "Add GitHub Pages workflow generator",
+    "motivation": "Static users need a documented Pages workflow.",
+    "acceptanceCriteria": [
+      "Generate least-privilege Pages workflow with artifact upload and deployment.",
+      "Validate YAML and document repository settings."
+    ],
+    "files": [
+      "assets/logic.mjs"
+    ],
+    "labels": [
+      "enhancement",
+      "ci-cd",
+      "help wanted",
+      "difficulty: intermediate",
+      "priority: medium"
+    ],
+    "difficulty": "intermediate",
+    "priority": "medium",
+    "milestone": "MVP 3 - Developer Experience",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-36",
+    "title": "Add deployment readiness checklist tool",
+    "motivation": "Developers need a reusable pre-deployment checklist.",
+    "acceptanceCriteria": [
+      "Offer static and server checklists; export Markdown.",
+      "Test reset and export."
+    ],
+    "files": [
+      "assets/",
+      "scripts/build.mjs"
+    ],
+    "labels": [
+      "enhancement",
+      "ui-ux",
+      "help wanted",
+      "difficulty: intermediate",
+      "priority: medium"
+    ],
+    "difficulty": "intermediate",
+    "priority": "medium",
+    "milestone": "MVP 3 - Developer Experience",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-37",
+    "title": "Add configuration diff viewer",
+    "motivation": "Developers need to review changes before replacing files.",
+    "acceptanceCriteria": [
+      "Compare two local text inputs without uploading them.",
+      "Test additions, deletions and empty input."
+    ],
+    "files": [
+      "assets/",
+      "scripts/build.mjs"
+    ],
+    "labels": [
+      "enhancement",
+      "help wanted",
+      "difficulty: advanced",
+      "priority: medium"
+    ],
+    "difficulty": "advanced",
+    "priority": "medium",
+    "milestone": "MVP 3 - Developer Experience",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-38",
+    "title": "Add CLI JSON output mode",
+    "motivation": "Scripts need structured results.",
+    "acceptanceCriteria": [
+      "Support --json for list and search; preserve text default.",
+      "Test valid JSON and zero matches."
+    ],
+    "files": [
+      "bin/opendeploy.mjs",
+      "tests/"
+    ],
+    "labels": [
+      "cli",
+      "testing",
+      "help wanted",
+      "difficulty: beginner",
+      "priority: medium",
+      "good first issue"
+    ],
+    "difficulty": "beginner",
+    "priority": "medium",
+    "milestone": "MVP 3 - Developer Experience",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-39",
+    "title": "Add CLI platform filter",
+    "motivation": "CLI users need targeted recipe lists.",
+    "acceptanceCriteria": [
+      "Add --platform to list; validate unknown platform values.",
+      "Test case handling and no matches."
+    ],
+    "files": [
+      "bin/opendeploy.mjs",
+      "tests/"
+    ],
+    "labels": [
+      "cli",
+      "help wanted",
+      "difficulty: beginner",
+      "priority: medium",
+      "good first issue"
+    ],
+    "difficulty": "beginner",
+    "priority": "medium",
+    "milestone": "MVP 3 - Developer Experience",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-40",
+    "title": "Add catalog integrity manifest",
+    "motivation": "Offline users need to verify downloaded catalog bytes.",
+    "acceptanceCriteria": [
+      "Generate SHA-256 checksums of public JSON and archives.",
+      "Document verification and test deterministic generation."
+    ],
+    "files": [
+      "scripts/build.mjs",
+      "tests/"
+    ],
+    "labels": [
+      "enhancement",
+      "security",
+      "help wanted",
+      "difficulty: intermediate",
+      "priority: medium"
+    ],
+    "difficulty": "intermediate",
+    "priority": "medium",
+    "milestone": "MVP 3 - Developer Experience",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-41",
+    "title": "Add filter reset button",
+    "motivation": "Users need an obvious way to clear active filters.",
+    "acceptanceCriteria": [
+      "Clear search, selects and URL parameters.",
+      "Keep focus accessible and test count reset."
+    ],
+    "files": [
+      "assets/site.mjs",
+      "scripts/build.mjs"
+    ],
+    "labels": [
+      "ui-ux",
+      "accessibility",
+      "help wanted",
+      "difficulty: beginner",
+      "priority: medium",
+      "good first issue"
+    ],
+    "difficulty": "beginner",
+    "priority": "medium",
+    "milestone": "MVP 3 - Developer Experience",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-42",
+    "title": "Add global search keyboard shortcut",
+    "motivation": "Keyboard users need fast catalog access.",
+    "acceptanceCriteria": [
+      "Provide a documented shortcut that ignores typing fields.",
+      "Test focus and escape behavior."
+    ],
+    "files": [
+      "assets/site.mjs",
+      "scripts/build.mjs"
+    ],
+    "labels": [
+      "accessibility",
+      "help wanted",
+      "difficulty: beginner",
+      "priority: medium",
+      "good first issue"
+    ],
+    "difficulty": "beginner",
+    "priority": "medium",
+    "milestone": "MVP 3 - Developer Experience",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-43",
+    "title": "Add side-by-side recipe comparison",
+    "motivation": "Developers need to compare candidate configurations.",
+    "acceptanceCriteria": [
+      "Compare two selected recipes by platform, runtime, status and commands.",
+      "Handle missing or identical selections."
+    ],
+    "files": [
+      "scripts/build.mjs",
+      "assets/site.mjs"
+    ],
+    "labels": [
+      "enhancement",
+      "ui-ux",
+      "help wanted",
+      "difficulty: intermediate",
+      "priority: medium"
+    ],
+    "difficulty": "intermediate",
+    "priority": "medium",
+    "milestone": "MVP 3 - Developer Experience",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-44",
+    "title": "Add compatibility table view",
+    "motivation": "Dense compatibility entries need easy scanning.",
+    "acceptanceCriteria": [
+      "Add responsive table with status text and evidence links.",
+      "Check mobile overflow and keyboard navigation."
+    ],
+    "files": [
+      "scripts/build.mjs",
+      "assets/site.css"
+    ],
+    "labels": [
+      "ui-ux",
+      "accessibility",
+      "help wanted",
+      "difficulty: intermediate",
+      "priority: medium"
+    ],
+    "difficulty": "intermediate",
+    "priority": "medium",
+    "milestone": "MVP 3 - Developer Experience",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-45",
+    "title": "Document multi-service deployment architecture",
+    "motivation": "Contributors need a clear conceptual architecture.",
+    "acceptanceCriteria": [
+      "Create original Mermaid diagram for frontend/API/database boundaries.",
+      "Explain trusted configuration and secrets; label it conceptual."
+    ],
+    "files": [
+      "docs/"
+    ],
+    "labels": [
+      "documentation",
+      "help wanted",
+      "difficulty: beginner",
+      "priority: medium",
+      "good first issue"
+    ],
+    "difficulty": "beginner",
+    "priority": "medium",
+    "milestone": "MVP 3 - Developer Experience",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-46",
+    "title": "Plan localization infrastructure",
+    "motivation": "Non-English users need a maintainable translation approach.",
+    "acceptanceCriteria": [
+      "Propose translation schema and language routing; implement one test locale if feasible.",
+      "Avoid duplicating unmaintainable content."
+    ],
+    "files": [
+      "docs/",
+      "scripts/build.mjs"
+    ],
+    "labels": [
+      "enhancement",
+      "documentation",
+      "help wanted",
+      "difficulty: advanced",
+      "priority: medium"
+    ],
+    "difficulty": "advanced",
+    "priority": "medium",
+    "milestone": "MVP 3 - Developer Experience",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-47",
+    "title": "Expand Windows troubleshooting instructions",
+    "motivation": "Windows users need equivalent safe commands.",
+    "acceptanceCriteria": [
+      "Document CMD and PowerShell differences for environment variables and virtual environments.",
+      "Test or explicitly mark untested commands."
+    ],
+    "files": [
+      "docs/",
+      "content/troubleshooting/"
+    ],
+    "labels": [
+      "documentation",
+      "help wanted",
+      "difficulty: beginner",
+      "priority: medium",
+      "good first issue"
+    ],
+    "difficulty": "beginner",
+    "priority": "medium",
+    "milestone": "MVP 3 - Developer Experience",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-48",
+    "title": "Expand browser regression coverage",
+    "motivation": "More navigation and generator cases need browser-level checks.",
+    "acceptanceCriteria": [
+      "Add browser tests for invalid input, deep URLs and keyboard navigation.",
+      "Document setup and keep test evidence separate."
+    ],
+    "files": [
+      "tests/",
+      "docs/"
+    ],
+    "labels": [
+      "testing",
+      "accessibility",
+      "help wanted",
+      "difficulty: advanced",
+      "priority: medium"
+    ],
+    "difficulty": "advanced",
+    "priority": "medium",
+    "milestone": "MVP 3 - Developer Experience",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-49",
+    "title": "Add recipe verification report utility",
+    "motivation": "Maintainers need structured evidence without running arbitrary catalog commands.",
+    "acceptanceCriteria": [
+      "Accept explicit local check results and validate date, status and evidence.",
+      "Do not execute commands from contributor JSON."
+    ],
+    "files": [
+      "scripts/",
+      "tests/"
+    ],
+    "labels": [
+      "verification",
+      "ci-cd",
+      "help wanted",
+      "difficulty: advanced",
+      "priority: medium"
+    ],
+    "difficulty": "advanced",
+    "priority": "medium",
+    "milestone": "MVP 4 - Advanced Deployment Ecosystem",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  },
+  {
+    "id": "ODL-50",
+    "title": "Add stale-record review report",
+    "motivation": "Old claims need review before they become misleading.",
+    "acceptanceCriteria": [
+      "List records older than a configurable threshold.",
+      "Test date boundaries and provide machine-readable output."
+    ],
+    "files": [
+      "scripts/",
+      "tests/"
+    ],
+    "labels": [
+      "verification",
+      "testing",
+      "help wanted",
+      "difficulty: beginner",
+      "priority: medium",
+      "good first issue"
+    ],
+    "difficulty": "beginner",
+    "priority": "medium",
+    "milestone": "MVP 4 - Advanced Deployment Ecosystem",
+    "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
+  }
+]

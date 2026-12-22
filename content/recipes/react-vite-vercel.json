@@ -1,0 +1,35 @@
+{
+  "id": "react-vite-vercel",
+  "title": "React + Vite on Vercel",
+  "framework": "React",
+  "language": "JavaScript",
+  "platform": "Vercel",
+  "kind": "static",
+  "difficulty": "beginner",
+  "description": "Minimal React example for Vercel; includes source, local instructions and deployment configuration notes.",
+  "updated": "2026-12-22",
+  "files": [
+    "README.md",
+    "index.html",
+    "package.json",
+    "src.jsx",
+    "vercel.json"
+  ],
+  "install": "npm install",
+  "run": "npm run build\nnpm run preview",
+  "deploy": "Import project; select Vite, build npm run build, output dist. Use the supplied SPA rewrite.",
+  "checks": "Open preview, click Count and test a direct /details route after hosting. Generate and commit a reviewed lockfile before CI or production.",
+  "officialDocumentation": [
+    "https://vercel.com/docs/frameworks/frontend/vite",
+    "https://vite.dev/guide/static-deploy"
+  ],
+  "relatedTroubleshooting": [
+    "spa-refresh-404",
+    "output-directory",
+    "node-engine"
+  ],
+  "verification": {
+    "status": "unverified",
+    "evidence": []
+  }
+}

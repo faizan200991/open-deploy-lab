@@ -1,0 +1,12 @@
+{
+  "id": "typescript-eslint-range",
+  "title": "TypeScript and typescript-eslint",
+  "component": "TypeScript 7.1.2",
+  "related": "typescript-eslint 8.76.0",
+  "status": "incompatible",
+  "description": "User-supplied npm log from DevToolkit reports peer range >=4.8.4 <6.1.0. Not independently installed; check current package metadata.",
+  "officialDocumentation": [
+    "https://typescript-eslint.io/users/dependency-versions/"
+  ],
+  "updated": "2026-12-22"
+}

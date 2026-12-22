@@ -1,0 +1,22 @@
+name: Platform update
+description: Submit a focused platform update with supporting information.
+labels: ["platform-data"]
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: Context and motivation
+      description: Describe the affected recipe, page, or environment. Do not include secrets.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Expected result or proposed change
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Official references and actual test evidence
+      description: Include versions, commands, sanitized results and any limitations. Clearly state if untested.

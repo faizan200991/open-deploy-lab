@@ -1,0 +1,44 @@
+{
+  "id": "fastapi-render",
+  "title": "FastAPI on Render",
+  "framework": "FastAPI",
+  "language": "Python",
+  "platform": "Render",
+  "kind": "server",
+  "difficulty": "intermediate",
+  "description": "Minimal FastAPI example for Render; includes source, local instructions and deployment configuration notes.",
+  "updated": "2026-12-22",
+  "files": [
+    "README.md",
+    "app.py",
+    "requirements.txt"
+  ],
+  "install": "python -m pip install -r requirements.txt",
+  "run": "python -m uvicorn app:app --host 127.0.0.1 --port 8000",
+  "deploy": "Render web service: build pip install -r requirements.txt, start uvicorn app:app --host 0.0.0.0 --port $PORT, health /health.",
+  "checks": "GET /health and /docs; expect JSON status ok and API documentation.",
+  "officialDocumentation": [
+    "https://render.com/docs/deploy-fastapi",
+    "https://render.com/docs/web-services"
+  ],
+  "relatedTroubleshooting": [
+    "uvicorn-module",
+    "port-binding",
+    "python-runtime"
+  ],
+  "verification": {
+    "status": "local-verified",
+    "evidence": [
+      {
+        "type": "local-verified",
+        "date": "2026-12-22",
+        "runtime": "Python 3.13.5; fastapi 0.128.2; uvicorn 0.48.0",
+        "os": "Linux",
+        "command": "python -m uvicorn app:app --host 127.0.0.1 --port 4199",
+        "check": "GET http://127.0.0.1:4199/health returned status ok",
+        "result": "passed",
+        "notes": "Existing environment packages; clean dependency installation and Render deployment not tested."
+      }
+    ]
+  }
+}

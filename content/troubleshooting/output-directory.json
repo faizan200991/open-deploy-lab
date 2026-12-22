@@ -1,0 +1,14 @@
+{
+  "id": "output-directory",
+  "title": "Incorrect output directory",
+  "message": "Output directory not found",
+  "cause": "The configured publish path differs from the actual build output.",
+  "fix": "Run a production build and inspect generated files; set the provider publish directory relative to the selected root.",
+  "reproduction": "Configure an incorrect publish directory after a build",
+  "expected": "The original failure no longer occurs and the relevant build or runtime smoke test passes.",
+  "status": "unverified",
+  "officialDocumentation": [
+    "https://developers.cloudflare.com/pages/configuration/build-configuration/"
+  ],
+  "updated": "2026-12-22"
+}

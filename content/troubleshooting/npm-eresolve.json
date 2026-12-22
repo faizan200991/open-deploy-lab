@@ -1,0 +1,14 @@
+{
+  "id": "npm-eresolve",
+  "title": "npm ERESOLVE dependency conflict",
+  "message": "ERESOLVE could not resolve",
+  "cause": "npm peer dependency ranges disagree.",
+  "fix": "Inspect npm explain and npm view <package> peerDependencies; select compatible versions, regenerate the lockfile with npm install, then run npm ci and tests. Avoid --force as a permanent fix.",
+  "reproduction": "npm install with incompatible peer ranges",
+  "expected": "The original failure no longer occurs and the relevant build or runtime smoke test passes.",
+  "status": "unverified",
+  "officialDocumentation": [
+    "https://docs.npmjs.com/cli/v11/commands/npm-install"
+  ],
+  "updated": "2026-12-22"
+}

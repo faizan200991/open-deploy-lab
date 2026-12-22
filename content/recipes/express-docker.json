@@ -1,0 +1,35 @@
+{
+  "id": "express-docker",
+  "title": "Express using Docker",
+  "framework": "Express",
+  "language": "JavaScript",
+  "platform": "Self-hosted Docker",
+  "kind": "container",
+  "difficulty": "intermediate",
+  "description": "Minimal Express example for Self-hosted Docker; includes source, local instructions and deployment configuration notes.",
+  "updated": "2026-12-22",
+  "files": [
+    ".dockerignore",
+    "Dockerfile",
+    "README.md",
+    "package-lock.json",
+    "package.json",
+    "server.js"
+  ],
+  "install": "docker build -t express-docker .",
+  "run": "docker run --rm -p 127.0.0.1:8080:8080 express-docker",
+  "deploy": "Deploy on a managed or self-hosted container runtime; configure TLS, ingress, resource limits and updates. Do not expose the local example directly to the public internet.",
+  "checks": "GET http://127.0.0.1:8080/health returns status ok; Docker image and runtime not tested here.",
+  "officialDocumentation": [
+    "https://docs.docker.com/",
+    "https://docs.docker.com/engine/network/port-publishing/"
+  ],
+  "relatedTroubleshooting": [
+    "docker-ports",
+    "loopback"
+  ],
+  "verification": {
+    "status": "unverified",
+    "evidence": []
+  }
+}

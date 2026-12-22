@@ -1,0 +1,12 @@
+{
+  "id": "docker-base",
+  "title": "Docker base image",
+  "component": "Node 22 / Python 3.12",
+  "related": "Target architecture",
+  "status": "unknown",
+  "description": "Verify image architecture, digest and security findings before release.",
+  "officialDocumentation": [
+    "https://docs.docker.com/build/building/multi-platform/"
+  ],
+  "updated": "2026-12-22"
+}

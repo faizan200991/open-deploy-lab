@@ -1,0 +1,14 @@
+{
+  "id": "vite-host",
+  "title": "Vite development server unreachable",
+  "message": "Connection refused",
+  "cause": "The development server listens on an interface not accessible to the caller.",
+  "fix": "Use --host 0.0.0.0 only for trusted local/container networks. Build static output for production instead of exposing the development server.",
+  "reproduction": "Access a loopback-only dev server from another host",
+  "expected": "The original failure no longer occurs and the relevant build or runtime smoke test passes.",
+  "status": "unverified",
+  "officialDocumentation": [
+    "https://vite.dev/config/server-options"
+  ],
+  "updated": "2026-12-22"
+}

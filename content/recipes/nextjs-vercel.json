@@ -1,0 +1,34 @@
+{
+  "id": "nextjs-vercel",
+  "title": "Next.js on Vercel",
+  "framework": "Next.js",
+  "language": "JavaScript",
+  "platform": "Vercel",
+  "kind": "server",
+  "difficulty": "intermediate",
+  "description": "Minimal Next.js example for Vercel; includes source, local instructions and deployment configuration notes.",
+  "updated": "2026-12-22",
+  "files": [
+    "README.md",
+    "app/api/health/route.js",
+    "app/layout.jsx",
+    "app/page.jsx",
+    "package.json"
+  ],
+  "install": "npm install",
+  "run": "npm run build\nnpm start",
+  "deploy": "Import with Next.js preset; do not set a static output directory for this API example.",
+  "checks": "Open / and /api/health; review npm audit and generate lockfile.",
+  "officialDocumentation": [
+    "https://vercel.com/docs/frameworks",
+    "https://nextjs.org/docs/app/getting-started/deploying"
+  ],
+  "relatedTroubleshooting": [
+    "node-engine",
+    "missing-env"
+  ],
+  "verification": {
+    "status": "unverified",
+    "evidence": []
+  }
+}

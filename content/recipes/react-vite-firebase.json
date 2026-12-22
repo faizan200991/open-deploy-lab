@@ -1,0 +1,35 @@
+{
+  "id": "react-vite-firebase",
+  "title": "React + Vite on Firebase Hosting",
+  "framework": "React",
+  "language": "JavaScript",
+  "platform": "Firebase Hosting",
+  "kind": "static",
+  "difficulty": "beginner",
+  "description": "Minimal React example for Firebase Hosting; includes source, local instructions and deployment configuration notes.",
+  "updated": "2026-12-22",
+  "files": [
+    "README.md",
+    "firebase.json",
+    "index.html",
+    "package.json",
+    "src.jsx"
+  ],
+  "install": "npm install",
+  "run": "npm run build\nnpm run preview",
+  "deploy": "Install Firebase CLI from official documentation, authenticate, select your own project, build, then firebase deploy --only hosting --project YOUR_PROJECT_ID. Review plan limits first.",
+  "checks": "Open preview, click Count and test a direct /details route after hosting. Generate and commit a reviewed lockfile before CI or production.",
+  "officialDocumentation": [
+    "https://firebase.google.com/docs/hosting/full-config",
+    "https://vite.dev/guide/static-deploy"
+  ],
+  "relatedTroubleshooting": [
+    "spa-refresh-404",
+    "output-directory",
+    "node-engine"
+  ],
+  "verification": {
+    "status": "unverified",
+    "evidence": []
+  }
+}

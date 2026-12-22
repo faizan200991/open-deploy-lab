@@ -1,0 +1,12 @@
+{
+  "id": "cloudflare-static",
+  "title": "Cloudflare Pages static output",
+  "component": "React / Astro",
+  "related": "dist",
+  "status": "conditional",
+  "description": "Build settings apply to existing Pages static projects. New projects may prefer Workers.",
+  "officialDocumentation": [
+    "https://developers.cloudflare.com/pages/configuration/build-configuration/"
+  ],
+  "updated": "2026-12-22"
+}

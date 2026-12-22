@@ -1,0 +1,14 @@
+{
+  "id": "python-runtime",
+  "title": "Python runtime mismatch",
+  "message": "Requires-Python version mismatch",
+  "cause": "The selected Python interpreter is outside the package supported range.",
+  "fix": "Use a supported Python minor version, recreate the virtual environment, install dependencies and run tests.",
+  "reproduction": "Install a package whose Requires-Python excludes the interpreter",
+  "expected": "The original failure no longer occurs and the relevant build or runtime smoke test passes.",
+  "status": "unverified",
+  "officialDocumentation": [
+    "https://packaging.python.org/en/latest/specifications/core-metadata/#requires-python"
+  ],
+  "updated": "2026-12-22"
+}

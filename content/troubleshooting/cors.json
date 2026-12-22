@@ -1,0 +1,14 @@
+{
+  "id": "cors",
+  "title": "Cross-origin request blocked",
+  "message": "No Access-Control-Allow-Origin header",
+  "cause": "The browser origin is not permitted by the server CORS policy.",
+  "fix": "Configure the backend to allow explicit trusted origins, methods and headers. Do not combine wildcard origins with credentials. Test preflight requests.",
+  "reproduction": "Request an API from a distinct browser origin",
+  "expected": "The original failure no longer occurs and the relevant build or runtime smoke test passes.",
+  "status": "unverified",
+  "officialDocumentation": [
+    "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS"
+  ],
+  "updated": "2026-12-22"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "firebase",
+  "title": "Firebase Hosting",
+  "types": [
+    "static"
+  ],
+  "description": "Static hosting; backend services require separate configuration and may incur charges.",
+  "pricing": "Check official terms and current quotas before deployment. No free-tier or commercial-use guarantee.",
+  "officialDocumentation": [
+    "https://firebase.google.com/docs/hosting/full-config",
+    "https://firebase.google.com/pricing"
+  ],
+  "updated": "2026-12-22",
+  "status": "reference"
+}

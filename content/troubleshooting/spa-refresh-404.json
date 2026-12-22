@@ -1,0 +1,14 @@
+{
+  "id": "spa-refresh-404",
+  "title": "SPA refresh returns 404",
+  "message": "404 NOT_FOUND after refreshing a client route",
+  "cause": "The host has no physical file for the client-side route.",
+  "fix": "For a pure SPA configure the provider-specific index.html fallback; do not rewrite API or static asset routes blindly. Test direct navigation and reload.",
+  "reproduction": "Open a client route directly on a static host without fallback",
+  "expected": "The original failure no longer occurs and the relevant build or runtime smoke test passes.",
+  "status": "unverified",
+  "officialDocumentation": [
+    "https://vercel.com/docs/frameworks/frontend/vite"
+  ],
+  "updated": "2026-12-22"
+}

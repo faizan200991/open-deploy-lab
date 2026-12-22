@@ -1,0 +1,14 @@
+{
+  "id": "loopback",
+  "title": "Server binds only to localhost",
+  "message": "Connection refused from container host",
+  "cause": "The process is reachable inside its namespace but not via the container network.",
+  "fix": "Bind 0.0.0.0 inside the container and publish only the needed port; keep local development exposure restricted.",
+  "reproduction": "Run a loopback-bound service inside a container",
+  "expected": "The original failure no longer occurs and the relevant build or runtime smoke test passes.",
+  "status": "unverified",
+  "officialDocumentation": [
+    "https://docs.docker.com/engine/network/"
+  ],
+  "updated": "2026-12-22"
+}

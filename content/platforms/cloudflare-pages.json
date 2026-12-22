@@ -1,0 +1,15 @@
+{
+  "id": "cloudflare-pages",
+  "title": "Cloudflare Pages",
+  "types": [
+    "static"
+  ],
+  "description": "Existing Pages projects can deploy static builds; evaluate Workers for new projects.",
+  "pricing": "Check official terms and current quotas before deployment. No free-tier or commercial-use guarantee.",
+  "officialDocumentation": [
+    "https://developers.cloudflare.com/pages/configuration/build-configuration/",
+    "https://www.cloudflare.com/plans/developer-platform/"
+  ],
+  "updated": "2026-12-22",
+  "status": "reference"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "static-server",
+  "title": "Persistent server and GitHub Pages",
+  "component": "Persistent HTTP process",
+  "related": "GitHub Pages",
+  "status": "incompatible",
+  "description": "Pages publishes static output, not a persistent application process.",
+  "officialDocumentation": [
+    "https://docs.github.com/en/pages"
+  ],
+  "updated": "2026-12-22"
+}

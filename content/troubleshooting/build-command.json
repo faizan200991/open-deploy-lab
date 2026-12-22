@@ -1,0 +1,14 @@
+{
+  "id": "build-command",
+  "title": "Incorrect build command",
+  "message": "Missing script: build",
+  "cause": "The configured build script is absent or runs in the wrong directory.",
+  "fix": "Inspect package.json scripts, select the correct project root, run the build locally, then match provider settings.",
+  "reproduction": "Run npm run build in a directory without a build script",
+  "expected": "The original failure no longer occurs and the relevant build or runtime smoke test passes.",
+  "status": "unverified",
+  "officialDocumentation": [
+    "https://docs.npmjs.com/cli/v11/commands/npm-run-script"
+  ],
+  "updated": "2026-12-22"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "asset-base",
+  "title": "Incorrect asset base path",
+  "message": "Failed to load resource: 404",
+  "cause": "The bundle points at the wrong public base URL.",
+  "fix": "Set Vite base to the deployment path (for a project subpath, include both slashes), rebuild and inspect requested asset URLs.",
+  "reproduction": "Deploy a root-relative bundle under a subdirectory",
+  "expected": "The original failure no longer occurs and the relevant build or runtime smoke test passes.",
+  "status": "unverified",
+  "officialDocumentation": [
+    "https://vite.dev/guide/static-deploy"
+  ],
+  "updated": "2026-12-22"
+}

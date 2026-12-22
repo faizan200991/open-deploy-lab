@@ -1,0 +1,14 @@
+{
+  "id": "node-engine",
+  "title": "Unsupported Node.js engine",
+  "message": "EBADENGINE Unsupported engine",
+  "cause": "A package declares a runtime range that excludes the installed Node version.",
+  "fix": "Compare node -v with package engines; use a supported runtime locally and in CI and hosting. Reinstall using the lockfile.",
+  "reproduction": "Run npm install with a runtime outside engines.node",
+  "expected": "The original failure no longer occurs and the relevant build or runtime smoke test passes.",
+  "status": "unverified",
+  "officialDocumentation": [
+    "https://docs.npmjs.com/cli/v11/configuring-npm/package-json#engines"
+  ],
+  "updated": "2026-12-22"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "npm-ci-lockfile",
+  "title": "npm ci lockfile mismatch",
+  "message": "npm ci can only install packages when package.json and package-lock.json are in sync",
+  "cause": "Manifest changes were not reflected in the committed lockfile.",
+  "fix": "Run npm install with the intended runtime, review lockfile changes, commit both files, and rerun npm ci.",
+  "reproduction": "Change package.json without regenerating the lockfile",
+  "expected": "The original failure no longer occurs and the relevant build or runtime smoke test passes.",
+  "status": "unverified",
+  "officialDocumentation": [
+    "https://docs.npmjs.com/cli/v11/commands/npm-ci"
+  ],
+  "updated": "2026-12-22"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "railway",
+  "title": "Railway",
+  "types": [
+    "server",
+    "container"
+  ],
+  "description": "Review build and runtime configuration and usage billing before deploying.",
+  "pricing": "Check official terms and current quotas before deployment. No free-tier or commercial-use guarantee.",
+  "officialDocumentation": [
+    "https://docs.railway.com/",
+    "https://railway.com/pricing"
+  ],
+  "updated": "2026-12-22",
+  "status": "reference"
+}

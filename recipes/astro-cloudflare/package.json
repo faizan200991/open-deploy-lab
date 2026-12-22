@@ -1,0 +1,16 @@
+{
+  "name": "astro-example",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "astro": "7.5.3"
+  },
+  "optionalDependencies": {
+    "@astrojs/compiler-binding-win32-x64-msvc": "0.6.0"
+  }
+}

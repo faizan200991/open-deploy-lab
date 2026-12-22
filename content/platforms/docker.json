@@ -1,0 +1,15 @@
+{
+  "id": "docker",
+  "title": "Self-hosted Docker",
+  "types": [
+    "container"
+  ],
+  "description": "Requires a Docker-compatible host, networking, updates and operational responsibility.",
+  "pricing": "Check official terms and current quotas before deployment. No free-tier or commercial-use guarantee.",
+  "officialDocumentation": [
+    "https://docs.docker.com/",
+    "https://www.docker.com/pricing/"
+  ],
+  "updated": "2026-12-22",
+  "status": "reference"
+}

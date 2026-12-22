@@ -1,0 +1,14 @@
+{
+  "id": "missing-env",
+  "title": "Missing environment variable",
+  "message": "Required environment variable is missing",
+  "cause": "The build or process does not receive a required setting.",
+  "fix": "Add the variable in the correct hosting environment; distinguish public build values from server secrets, redeploy, and verify without printing the value.",
+  "reproduction": "Run an app with a required environment key unset",
+  "expected": "The original failure no longer occurs and the relevant build or runtime smoke test passes.",
+  "status": "unverified",
+  "officialDocumentation": [
+    "https://vercel.com/docs/environment-variables"
+  ],
+  "updated": "2026-12-22"
+}

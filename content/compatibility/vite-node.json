@@ -1,0 +1,12 @@
+{
+  "id": "vite-node",
+  "title": "Vite and Node.js",
+  "component": "Vite 8",
+  "related": "Node 22.12+ in major 22",
+  "status": "conditional",
+  "description": "Check the installed Vite package engines; Node 22.12 is the Vite 8 documented minimum for the 22 line.",
+  "officialDocumentation": [
+    "https://vite.dev/guide/"
+  ],
+  "updated": "2026-12-22"
+}

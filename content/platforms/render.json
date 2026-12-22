@@ -1,0 +1,15 @@
+{
+  "id": "render",
+  "title": "Render",
+  "types": [
+    "server"
+  ],
+  "description": "Web services must listen on the supplied port and a public interface.",
+  "pricing": "Check official terms and current quotas before deployment. No free-tier or commercial-use guarantee.",
+  "officialDocumentation": [
+    "https://render.com/docs/web-services",
+    "https://render.com/pricing"
+  ],
+  "updated": "2026-12-22",
+  "status": "reference"
+}

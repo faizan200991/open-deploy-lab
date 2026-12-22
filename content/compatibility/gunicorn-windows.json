@@ -1,0 +1,12 @@
+{
+  "id": "gunicorn-windows",
+  "title": "Gunicorn and native Windows",
+  "component": "Gunicorn",
+  "related": "Native Windows",
+  "status": "incompatible",
+  "description": "Use Unix/WSL or a Windows-compatible WSGI server for local testing.",
+  "officialDocumentation": [
+    "https://docs.gunicorn.org/"
+  ],
+  "updated": "2026-12-22"
+}

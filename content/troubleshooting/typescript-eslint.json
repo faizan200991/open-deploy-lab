@@ -1,0 +1,14 @@
+{
+  "id": "typescript-eslint",
+  "title": "TypeScript and ESLint mismatch",
+  "message": "Unsupported TypeScript version",
+  "cause": "The lint integration supports only a bounded TypeScript range.",
+  "fix": "Inspect npm view typescript-eslint peerDependencies; retain a supported compiler or upgrade the lint stack together and run lint and type checks.",
+  "reproduction": "Install a compiler outside the lint package peer range",
+  "expected": "The original failure no longer occurs and the relevant build or runtime smoke test passes.",
+  "status": "unverified",
+  "officialDocumentation": [
+    "https://typescript-eslint.io/users/dependency-versions/"
+  ],
+  "updated": "2026-12-22"
+}

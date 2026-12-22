@@ -1,0 +1,14 @@
+{
+  "id": "actions-runtime",
+  "title": "GitHub Actions runtime failure",
+  "message": "Workflow step failed during dependency installation",
+  "cause": "CI runtime, action requirements or dependency versions differ from local development.",
+  "fix": "Pin compatible runtime and action versions, inspect the failing step, reproduce its commands locally and rerun the workflow.",
+  "reproduction": "Run the build with a mismatched runtime",
+  "expected": "The original failure no longer occurs and the relevant build or runtime smoke test passes.",
+  "status": "unverified",
+  "officialDocumentation": [
+    "https://docs.github.com/en/actions"
+  ],
+  "updated": "2026-12-22"
+}

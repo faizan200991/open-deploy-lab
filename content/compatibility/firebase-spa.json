@@ -1,0 +1,12 @@
+{
+  "id": "firebase-spa",
+  "title": "Firebase SPA route",
+  "component": "Client-side router",
+  "related": "Hosting rewrite",
+  "status": "conditional",
+  "description": "Fallback to index.html for unmatched application routes; test actual assets and routes.",
+  "officialDocumentation": [
+    "https://firebase.google.com/docs/hosting/full-config"
+  ],
+  "updated": "2026-12-22"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "uvicorn-module",
+  "title": "Uvicorn module import failure",
+  "message": "Error loading ASGI app. Could not import module",
+  "cause": "The module path or current working directory does not match the ASGI application.",
+  "fix": "From the correct root run python -m uvicorn app:app; verify the module and exported application name.",
+  "reproduction": "Run uvicorn with a nonexistent module path",
+  "expected": "The original failure no longer occurs and the relevant build or runtime smoke test passes.",
+  "status": "unverified",
+  "officialDocumentation": [
+    "https://www.uvicorn.org/settings/"
+  ],
+  "updated": "2026-12-22"
+}

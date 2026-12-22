@@ -1,0 +1,12 @@
+{
+  "id": "next-node",
+  "title": "Next.js and Node runtime",
+  "component": "Next.js 16",
+  "related": "Node 22",
+  "status": "conditional",
+  "description": "Confirm package engine and selected hosting runtime before building.",
+  "officialDocumentation": [
+    "https://nextjs.org/docs/app/getting-started/installation"
+  ],
+  "updated": "2026-12-22"
+}

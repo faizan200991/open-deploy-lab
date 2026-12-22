@@ -1,0 +1,14 @@
+{
+  "id": "docker-ports",
+  "title": "Docker port mapping mismatch",
+  "message": "Connection refused on published port",
+  "cause": "The host port or container port does not match the application listener.",
+  "fix": "Inspect docker ps and logs; map host:container to the actual container port, e.g. -p 127.0.0.1:8080:8080 for local checks.",
+  "reproduction": "Publish a different container port from the application port",
+  "expected": "The original failure no longer occurs and the relevant build or runtime smoke test passes.",
+  "status": "unverified",
+  "officialDocumentation": [
+    "https://docs.docker.com/engine/network/port-publishing/"
+  ],
+  "updated": "2026-12-22"
+}

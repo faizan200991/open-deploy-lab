@@ -1,0 +1,12 @@
+{
+  "id": "render-port",
+  "title": "Render HTTP listener",
+  "component": "Web service",
+  "related": "0.0.0.0:$PORT",
+  "status": "conditional",
+  "description": "The application must expose a reachable port; test health endpoint on the allocated port.",
+  "officialDocumentation": [
+    "https://render.com/docs/web-services"
+  ],
+  "updated": "2026-12-22"
+}

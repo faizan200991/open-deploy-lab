@@ -1,0 +1,14 @@
+{
+  "id": "python-install",
+  "title": "Python package installation fails",
+  "message": "Could not build wheels",
+  "cause": "The interpreter, operating system or available native build dependencies may not match the package.",
+  "fix": "Check python --version, package supported versions and wheel availability; use a supported runtime or install documented build prerequisites.",
+  "reproduction": "Install a package without a compatible wheel or build prerequisites",
+  "expected": "The original failure no longer occurs and the relevant build or runtime smoke test passes.",
+  "status": "unverified",
+  "officialDocumentation": [
+    "https://pip.pypa.io/en/stable/topics/local-project-installs/"
+  ],
+  "updated": "2026-12-22"
+}

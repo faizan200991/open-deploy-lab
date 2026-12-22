@@ -1,0 +1,34 @@
+{
+  "id": "react-vite-cloudflare",
+  "title": "React + Vite on Cloudflare Pages",
+  "framework": "React",
+  "language": "JavaScript",
+  "platform": "Cloudflare Pages",
+  "kind": "static",
+  "difficulty": "beginner",
+  "description": "Minimal React example for Cloudflare Pages; includes source, local instructions and deployment configuration notes.",
+  "updated": "2026-12-22",
+  "files": [
+    "README.md",
+    "index.html",
+    "package.json",
+    "src.jsx"
+  ],
+  "install": "npm install",
+  "run": "npm run build\nnpm run preview",
+  "deploy": "For an existing Pages project use build npm run build and output dist; use the documented default SPA behavior or evaluate Workers for new projects.",
+  "checks": "Open preview, click Count and test a direct /details route after hosting. Generate and commit a reviewed lockfile before CI or production.",
+  "officialDocumentation": [
+    "https://developers.cloudflare.com/pages/configuration/build-configuration/",
+    "https://vite.dev/guide/static-deploy"
+  ],
+  "relatedTroubleshooting": [
+    "spa-refresh-404",
+    "output-directory",
+    "node-engine"
+  ],
+  "verification": {
+    "status": "unverified",
+    "evidence": []
+  }
+}

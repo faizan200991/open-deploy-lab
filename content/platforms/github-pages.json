@@ -1,0 +1,15 @@
+{
+  "id": "github-pages",
+  "title": "GitHub Pages",
+  "types": [
+    "static"
+  ],
+  "description": "Static publication; cannot run a conventional persistent backend.",
+  "pricing": "Check official terms and current quotas before deployment. No free-tier or commercial-use guarantee.",
+  "officialDocumentation": [
+    "https://docs.github.com/en/pages",
+    "https://github.com/pricing"
+  ],
+  "updated": "2026-12-22",
+  "status": "reference"
+}

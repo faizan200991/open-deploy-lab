@@ -1,0 +1,15 @@
+{
+  "id": "netlify",
+  "title": "Netlify",
+  "types": [
+    "static"
+  ],
+  "description": "Static builds and supported functions; this catalog covers static hosting.",
+  "pricing": "Check official terms and current quotas before deployment. No free-tier or commercial-use guarantee.",
+  "officialDocumentation": [
+    "https://docs.netlify.com/",
+    "https://www.netlify.com/pricing/"
+  ],
+  "updated": "2026-12-22",
+  "status": "reference"
+}

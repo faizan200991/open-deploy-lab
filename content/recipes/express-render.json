@@ -1,0 +1,43 @@
+{
+  "id": "express-render",
+  "title": "Express API on Render",
+  "framework": "Express",
+  "language": "JavaScript",
+  "platform": "Render",
+  "kind": "server",
+  "difficulty": "intermediate",
+  "description": "Minimal Express example for Render; includes source, local instructions and deployment configuration notes.",
+  "updated": "2026-12-22",
+  "files": [
+    "README.md",
+    "package-lock.json",
+    "package.json",
+    "server.js"
+  ],
+  "install": "npm ci",
+  "run": "npm start",
+  "deploy": "Render web service: root recipes/express-render, build npm ci, start npm start, health check /health.",
+  "checks": "GET /health should return {\"status\":\"ok\"}. Prior preview reports a local check; not independently rerun in this revision.",
+  "officialDocumentation": [
+    "https://render.com/docs/deploy-node-express-app",
+    "https://render.com/docs/web-services"
+  ],
+  "relatedTroubleshooting": [
+    "port-binding",
+    "missing-env"
+  ],
+  "verification": {
+    "status": "unverified",
+    "evidence": []
+  },
+  "priorReportedEvidence": [
+    {
+      "date": "2026-12-22T14:14:53.640Z",
+      "runtime": "Node v22.24.0",
+      "os": "linux",
+      "command": "node server.js",
+      "check": "GET /health",
+      "result": "passed"
+    }
+  ]
+}
