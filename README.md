@@ -2,16 +2,16 @@
   <h1>OpenDeploy Lab</h1>
   <p><strong>Build anywhere. Deploy with confidence.</strong></p>
   <p>Open-source deployment recipes, troubleshooting, compatibility references and verification evidence.</p>
-  <p><a href="LICENSE">MIT License</a> · <a href="CONTRIBUTING.md">Contribute</a> · <a href="ROADMAP.md">Roadmap</a> · <a href="docs/RELEASE_READINESS.md">Release readiness</a></p>
+  <p><a href="https://open-deploy-lab.vercel.app/">Live website</a> · <a href="LICENSE">MIT License</a> · <a href="CONTRIBUTING.md">Contribute</a> · <a href="ROADMAP.md">Roadmap</a> · <a href="docs/RELEASE_READINESS.md">Release readiness</a></p>
 </div>
 
-![OpenDeploy Lab homepage](docs/screenshots/homepage.webp)
+![OpenDeploy Lab homepage](docs/screenshots/homepage.png)
 
 ## Why OpenDeploy Lab?
 
 Generating an application and deploying it reliably are different problems. OpenDeploy Lab collects independent examples, provider configuration notes and practical troubleshooting records in a structured, searchable catalog. Contributions can be small: a corrected reference, a reproducible error, a verified environment or a new runnable example.
 
-**Current status:** v0.1.0 release candidate, not a published production release. The catalog contains 12 example projects, 20 troubleshooting records, 9 platform profiles and 10 compatibility records. Verification is explicitly scoped; most examples still need independent builds and dependency audits. See the [implementation report](docs/IMPLEMENTATION_REPORT.md).
+**Current status:** v0.1.0 early-release catalog; the website is deployed. Individual recipe verification is ongoing. The catalog contains 12 recipe records (10 downloadable; Astro and Streamlit downloads paused), 20 troubleshooting records, 9 platform profiles and 10 compatibility records. Verification is explicitly scoped; most examples still need independent builds and dependency audits. See the [implementation report](docs/IMPLEMENTATION_REPORT.md).
 
 ## Features
 
@@ -29,12 +29,14 @@ Generating an application and deploying it reliably are different problems. Open
 ## Interface previews
 
 <table>
-<tr><td width="50%"><img src="docs/screenshots/recipe-library.webp" alt="Recipe library" width="100%"><br>Recipe library</td><td width="50%"><img src="docs/screenshots/recipe-details.webp" alt="Recipe detail" width="100%"><br>Recipe details</td></tr>
-<tr><td><img src="docs/screenshots/troubleshooting.webp" alt="Troubleshooting library" width="100%"><br>Troubleshooting</td><td><img src="docs/screenshots/compatibility.webp" alt="Compatibility catalog" width="100%"><br>Compatibility</td></tr>
-<tr><td><img src="docs/screenshots/deployment-wizard.webp" alt="Deployment wizard" width="100%"><br>Deployment wizard</td><td><img src="docs/screenshots/configuration-generator.webp" alt="Configuration generator" width="100%"><br>Configuration generator</td></tr>
+<tr><td width="50%"><img src="docs/screenshots/recipe-library.png" alt="Recipe library" width="100%"><br>Recipe library</td><td width="50%"><img src="docs/screenshots/recipe-details.png" alt="Recipe detail" width="100%"><br>Recipe details</td></tr>
+<tr><td><img src="docs/screenshots/troubleshooting.png" alt="Troubleshooting library" width="100%"><br>Troubleshooting</td><td><img src="docs/screenshots/compatibility.png" alt="Compatibility catalog" width="100%"><br>Compatibility</td></tr>
+<tr><td><img src="docs/screenshots/deployment-wizard.png" alt="Deployment wizard" width="100%"><br>Deployment wizard</td><td><img src="docs/screenshots/configuration-generator.png" alt="Configuration generator" width="100%"><br>Configuration generator</td></tr>
 </table>
 
-Screenshots are real Chromium renderings of the generated HTML and stylesheet in a local DOM fixture. HTTP navigation was blocked by the review sandbox; these are not evidence of a deployed site or full browser integration tests. [Dark mode](docs/screenshots/dark-mode.webp) · [Mobile](docs/screenshots/mobile-view.webp) · [Platform profiles](docs/screenshots/platforms.webp).
+Screenshots are captured from the local generated website in Chromium via Playwright. They are not evidence of individual cloud recipe deployments. [Dark mode](docs/screenshots/dark-mode.png) · [Mobile](docs/screenshots/mobile-view.png) · [Platform profiles](docs/screenshots/platforms.png).
+
+![Platform catalog](docs/screenshots/platforms.png)
 
 ## Quick start
 
@@ -55,12 +57,12 @@ Open `http://127.0.0.1:4173/`. The server serves generated files; rebuild after 
 
 - React + Vite: Vercel, Netlify, Cloudflare Pages and Firebase Hosting
 - Next.js: Vercel
-- Astro: Cloudflare Pages
+- Astro: Cloudflare Pages (security hold; download and recommendation disabled)
 - Express, Flask and FastAPI: Render
-- Streamlit: Community Cloud
+- Streamlit: Community Cloud (security hold; download and recommendation disabled)
 - Express and FastAPI: Docker
 
-Each recipe contains source, installation and deployment instructions, references and verification information. Missing npm recipe locks must be generated and reviewed before production use. No live verification is claimed.
+Each recipe contains source, installation and deployment instructions, references and verification information. Dependency lockfiles are included in npm recipe downloads where present. No live cloud verification of the individual recipes is claimed.
 
 ## CLI
 

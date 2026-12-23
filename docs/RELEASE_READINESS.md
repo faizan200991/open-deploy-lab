@@ -22,3 +22,9 @@ The uploaded archive contained only the earlier 2-recipe, 5-record preview. The 
 
 **Status:** suitable for local maintainer review and private CI testing, not independently certified production-ready. Complete the blocking checks in `docs/maintainer/SETUP.md` before public release.
 Astro 7.5.3: Windows native compiler blocked by Application Control; four moderate dependency audit findings remain. Linux verification required.
+
+## Current preparation
+
+See [RECIPE_CHECKS.md](RECIPE_CHECKS.md) for the actual latest Codespaces checks. Astro is on security hold; it is not offered as a runnable download or wizard candidate. The website is already deployed at https://open-deploy-lab.vercel.app/.
+
+Streamlit is also on a security hold following the reported Pillow CVE-2026-137940 finding; its source is retained for maintainers, but its ZIP and wizard recommendation are disabled. Neither hold resolves the underlying advisory. Historical deployment URLs and Git history may still contain previous examples.

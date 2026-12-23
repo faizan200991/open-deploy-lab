@@ -1,3 +1,9 @@
+# Security hold
+
+> Download temporarily unavailable: Astro 7.5.3 builds on Linux, but unresolved moderate CSS parser advisories affect its dependency tree. Windows native compiler execution was also blocked by Application Control. Do not install or deploy this example until reviewed.
+
+The historical example remains in the repository for maintainers. Do not follow the commands below while the hold is active.
+
 # Astro static site on Cloudflare Pages
 
 ## Local setup

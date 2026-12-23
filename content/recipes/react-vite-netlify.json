@@ -13,7 +13,8 @@
     "index.html",
     "netlify.toml",
     "package.json",
-    "src.jsx"
+    "src.jsx",
+    "package-lock.json"
   ],
   "install": "npm install",
   "run": "npm run build\nnpm run preview",

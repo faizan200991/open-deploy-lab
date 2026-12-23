@@ -13,7 +13,8 @@
     "index.html",
     "package.json",
     "src.jsx",
-    "vercel.json"
+    "vercel.json",
+    "package-lock.json"
   ],
   "install": "npm install",
   "run": "npm run build\nnpm run preview",

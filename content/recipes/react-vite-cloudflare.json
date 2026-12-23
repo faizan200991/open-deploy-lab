@@ -12,7 +12,8 @@
     "README.md",
     "index.html",
     "package.json",
-    "src.jsx"
+    "src.jsx",
+    "package-lock.json"
   ],
   "install": "npm install",
   "run": "npm run build\nnpm run preview",
