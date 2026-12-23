@@ -1,3 +1,9 @@
+# Security hold
+
+> Download temporarily unavailable: the December 23, 2026 Codespaces audit reported Pillow 13.0.0 affected by CVE-2026-137940. The Streamlit AppTest passed, but dependency security review is still required. Do not install or deploy this example until reviewed.
+
+The historical example is retained for maintainers. Do not follow the commands below while the hold is active.
+
 # Streamlit on Community Cloud
 
 ## Local setup

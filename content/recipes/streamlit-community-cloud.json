@@ -6,17 +6,17 @@
   "platform": "Streamlit Community Cloud",
   "kind": "data-app",
   "difficulty": "beginner",
-  "description": "Minimal Streamlit example for Streamlit Community Cloud; includes source, local instructions and deployment configuration notes.",
+  "description": "Streamlit Community Cloud reference; runnable download paused pending Pillow dependency security review.",
   "updated": "2026-12-22",
   "files": [
     "README.md",
     "app.py",
     "requirements.txt"
   ],
-  "install": "python -m pip install -r requirements.txt",
-  "run": "python -m streamlit run app.py",
-  "deploy": "Connect a GitHub repository in Community Cloud, select recipes/streamlit-community-cloud/app.py and review dependency detection and usage limits.",
-  "checks": "Open the local URL and verify the chart renders.",
+  "install": "Unavailable pending security review.",
+  "run": "Unavailable pending security review.",
+  "deploy": "Consult official documentation; this example is not currently recommended.",
+  "checks": "Download temporarily unavailable: the December 23, 2026 Codespaces audit reported Pillow 13.0.0 affected by CVE-2026-137940. The Streamlit AppTest passed, but dependency security review is still required. Do not install or deploy this example until reviewed.",
   "officialDocumentation": [
     "https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy",
     "https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/app-dependencies"
@@ -28,5 +28,6 @@
   "verification": {
     "status": "unverified",
     "evidence": []
-  }
+  },
+  "downloadDisabled": "Download temporarily unavailable: the December 23, 2026 Codespaces audit reported Pillow 13.0.0 affected by CVE-2026-137940. The Streamlit AppTest passed, but dependency security review is still required. Do not install or deploy this example until reviewed."
 }

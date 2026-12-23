@@ -6,17 +6,18 @@
   "platform": "Cloudflare Pages",
   "kind": "static",
   "difficulty": "beginner",
-  "description": "Minimal Astro example for Cloudflare Pages; includes source, local instructions and deployment configuration notes.",
+  "description": "Astro static hosting reference; runnable download paused pending dependency security review.",
   "updated": "2026-12-22",
   "files": [
     "README.md",
     "package.json",
-    "src/pages/index.astro"
+    "src/pages/index.astro",
+    "package-lock.json"
   ],
-  "install": "npm install",
-  "run": "npm run build\nnpm run preview",
-  "deploy": "Existing Pages project: build npm run build, output dist. New projects should assess Workers guidance.",
-  "checks": "Open generated static page; review runtime and dependency advisory requirements before deployment.",
+  "install": "Unavailable pending security review.",
+  "run": "Unavailable pending security review.",
+  "deploy": "Consult the official documentation; this example is not currently recommended.",
+  "checks": "Download temporarily unavailable: Astro 7.5.3 builds on Linux, but unresolved moderate CSS parser advisories affect its dependency tree. Windows native compiler execution was also blocked by Application Control. Do not install or deploy this example until reviewed.",
   "officialDocumentation": [
     "https://developers.cloudflare.com/pages/configuration/build-configuration/",
     "https://docs.astro.build/en/guides/deploy/cloudflare/"
@@ -28,5 +29,6 @@
   "verification": {
     "status": "unverified",
     "evidence": []
-  }
+  },
+  "downloadDisabled": "Download temporarily unavailable: Astro 7.5.3 builds on Linux, but unresolved moderate CSS parser advisories affect its dependency tree. Windows native compiler execution was also blocked by Application Control. Do not install or deploy this example until reviewed."
 }

@@ -126,26 +126,27 @@
   },
   {
     "id": "ODL-06",
-    "title": "Add Astro on GitHub Pages deployment recipe",
-    "motivation": "Developers need a minimal Astro example targeting GitHub Pages, with evidence and limitations.",
+    "title": "Restore secure Astro Cloudflare recipe download",
+    "motivation": "The Astro example is on security hold because of unresolved CSS parser advisories and a Windows compiler policy block.",
     "acceptanceCriteria": [
-      "Add isolated runnable source and catalog metadata; use an existing platform record or introduce a sourced one if needed.",
-      "Include current official GitHub Pages references, dependency locks where supported, commands and relevant limitations.",
-      "Run and record static page and base path; do not claim live verification without a tested deployment."
+      "Find a supported dependency combination with a clean audit; do not blindly force a downgrade or disable endpoint security.",
+      "Verify npm ci, the Astro build and relevant SVG handling on Linux; document Windows native compiler limitations.",
+      "Restore the catalog download only after review and add regression evidence."
     ],
     "files": [
-      "recipes/",
-      "content/recipes/",
-      "content/platforms/"
+      "recipes/astro-cloudflare/",
+      "content/recipes/astro-cloudflare.json",
+      "tests/"
     ],
     "labels": [
-      "new-recipe",
+      "security",
+      "verification",
       "help wanted",
-      "difficulty: intermediate",
-      "priority: medium"
+      "difficulty: advanced",
+      "priority: high"
     ],
-    "difficulty": "intermediate",
-    "priority": "medium",
+    "difficulty": "advanced",
+    "priority": "high",
     "milestone": "MVP 1 - Community and Catalog Expansion",
     "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
   },
@@ -697,26 +698,26 @@
   },
   {
     "id": "ODL-29",
-    "title": "Independently verify streamlit-community-cloud",
-    "motivation": "The catalog needs independently reproducible results.",
+    "title": "Restore secure Streamlit Community Cloud recipe",
+    "motivation": "Streamlit AppTest passed but the resolved Pillow dependency was reported vulnerable to CVE-2026-137940. The runnable download is paused pending review.",
     "acceptanceCriteria": [
-      "Install the recipe in a clean environment and run startup and chart render.",
-      "Record date, runtime, lockfile or resolved versions, command, result and limitations.",
-      "Local checks do not justify live status; no paid account required."
+      "Identify a supported dependency combination and verify a clean audit of the resolved environment.",
+      "Run pip check and Streamlit AppTest in a clean environment; record versions and limitations.",
+      "Restore the download and wizard candidate only after security review; update regression tests and evidence."
     ],
     "files": [
       "recipes/streamlit-community-cloud/",
       "content/recipes/streamlit-community-cloud.json"
     ],
     "labels": [
+      "security",
       "verification",
-      "needs-verification",
       "help wanted",
       "difficulty: intermediate",
-      "priority: medium"
+      "priority: high"
     ],
     "difficulty": "intermediate",
-    "priority": "medium",
+    "priority": "high",
     "milestone": "MVP 1 - Community and Catalog Expansion",
     "testing": "Run npm run validate:content, npm test and npm run build. Include the relevant additional checks and report any unavailable tests."
   },

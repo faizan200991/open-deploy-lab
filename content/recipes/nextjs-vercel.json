@@ -13,7 +13,8 @@
     "app/api/health/route.js",
     "app/layout.jsx",
     "app/page.jsx",
-    "package.json"
+    "package.json",
+    "package-lock.json"
   ],
   "install": "npm install",
   "run": "npm run build\nnpm start",
