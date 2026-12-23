@@ -1,5 +1,5 @@
 {
   "name":"open-deploy-lab","version":"0.1.0","private":true,"type":"module","license":"MIT",
   "engines":{"node":">=22.12 <23"},"bin":{"opendeploy":"bin/opendeploy.mjs"},
-  "scripts":{"validate:content":"node scripts/catalog.mjs","test":"node --test","lint":"node scripts/check.mjs","build":"node scripts/build.mjs","dev":"node scripts/serve.mjs","preview":"node scripts/serve.mjs","verify":"node scripts/verify.mjs","issues":"node scripts/publish-issues.mjs"}
+  "scripts":{"validate:content":"node scripts/catalog.mjs","test":"node --test","lint":"node scripts/check.mjs","build":"node scripts/build.mjs","dev":"node scripts/serve.mjs","preview":"node scripts/serve.mjs","verify":"node scripts/verify.mjs","issues":"node scripts/publish-issues.mjs","report:stale":"node scripts/stale-records.mjs"}
 }

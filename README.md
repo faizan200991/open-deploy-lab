@@ -73,9 +73,11 @@ node bin/opendeploy.mjs recipe fastapi-render
 node bin/opendeploy.mjs download fastapi-render
 node bin/opendeploy.mjs troubleshoot ERESOLVE
 node bin/opendeploy.mjs validate
+npm run --silent report:stale -- --days 180
 ```
 
 Downloads create a ZIP in the current directory without overwriting existing files or executing code. No npm package has been published.
+The stale-record report prints JSON; `--days` sets its age threshold and optional `--as-of YYYY-MM-DD` selects the comparison date.
 
 ## Architecture and data
 
