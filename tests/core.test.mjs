@@ -13,4 +13,12 @@ test('rejects duplicates and unproven verification', () => {
 });
 test('search is case-insensitive', () => assert.match(cli('troubleshoot', 'eresolve'), /npm-eresolve/));
 test('empty search', () => assert.match(cli('search', 'zzzz'), /No matches/));
+test('--json prints the same records as the text output', () => {
+  for (const args of [['list'], ['search', 'react'], ['troubleshoot', 'eresolve']]) {
+    const records = JSON.parse(cli(...args, '--json'));
+    assert.ok(records.length > 0);
+    assert.equal(records.map((r) => `${r.id}\t${r.title}\n`).join(''), cli(...args));
+  }
+});
+test('--json prints an empty array without matches', () => assert.deepEqual(JSON.parse(cli('search', 'zzzz', '--json')), []));
 test('unknown recipe fails', () => assert.equal(spawnSync('node', [`${root}bin/opendeploy.mjs`, 'recipe', 'nope']).status, 1));
