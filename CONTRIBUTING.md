@@ -16,6 +16,8 @@ npm run build
 
 Run `npm run dev` and open `http://127.0.0.1:4173/`. The commands work in Windows CMD and Unix shells. Recipe commands can differ; read the corresponding recipe README.
 
+For Python recipes on Windows, see [environment variables and virtual environments in CMD and PowerShell](docs/WINDOWS_TROUBLESHOOTING.md).
+
 ## Add a recipe
 
 1. Create an isolated directory under `recipes/` with a unique lowercase slug, runnable source, dependency manifest and README. Generate a lockfile for npm recipes where possible; do not fabricate it. Include only necessary files.
