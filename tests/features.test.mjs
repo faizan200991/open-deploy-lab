@@ -1,4 +1,4 @@
-import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import os from 'node:os';import path from 'node:path';import {spawnSync} from 'node:child_process';import {load,validate,root,safeFile} from '../scripts/catalog.mjs';import {search,recommend,generate} from '../assets/logic.mjs';import {recipeZip} from '../scripts/zip.mjs';
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import os from 'node:os';import path from 'node:path';import {spawnSync} from 'node:child_process';import {load,validate,root,safeFile} from '../scripts/catalog.mjs';import {search,recommend,generate,compareRecipes} from '../assets/logic.mjs';import {recipeZip} from '../scripts/zip.mjs';
 const d=load();
 test('all planned catalog categories exist',()=>assert.ok(Object.values(d).every((a,i)=>a.length>=[12,20,9,10][i])));
 test('rejects invalid dates',()=>{const x=load();x.recipes[0].updated='2026-02-31';assert.match(validate(x).join(),/date/)});
@@ -13,6 +13,10 @@ test('wizard matches static React',()=>assert.ok(recommend(d.recipes,{framework:
 test('wizard excludes unsupported databases',()=>assert.equal(recommend(d.recipes,{database:true}).matches.length,0));
 test('wizard warns about costs',()=>assert.match(recommend(d.recipes,{free:true}).note,/billing/));
 test('wizard excludes incompatible kinds',()=>assert.ok(recommend(d.recipes,{framework:'React',kind:'container'}).matches.every(r=>r.framework==='React'&&r.kind==='container')));
+test('recipe comparison requires two selections',()=>assert.match(compareRecipes(d.recipes,'','fastapi-render').error,/Select two recipes/));
+test('recipe comparison rejects identical selections',()=>assert.match(compareRecipes(d.recipes,'fastapi-render','fastapi-render').error,/different recipes/));
+test('recipe comparison includes platform, runtime, status and commands',()=>{const result=compareRecipes(d.recipes,'fastapi-render','express-render');assert.equal(result.recipes[0].platform,'Render');assert.match(result.recipes[0].runtime,/Python/);assert.equal(result.recipes[0].status,'local-verified');assert.match(result.recipes[0].install,/pip install/);assert.match(result.recipes[0].run,/uvicorn/);assert.equal(result.recipes[1].title,'Express API on Render')});
+test('recipe comparison reports unknown selections',()=>assert.match(compareRecipes(d.recipes,'missing','fastapi-render').error,/could not be found/));
 test('Vercel output parses',()=>assert.deepEqual(JSON.parse(generate('vercel',{directory:'dist',spa:true}).text).rewrites,[{source:'/(.*)',destination:'/index.html'}]));
 test('Netlify generator can omit SPA fallback',()=>assert.doesNotMatch(generate('netlify',{spa:false}).text,/redirects/));
 test('generators reject injected output directory',()=>assert.throws(()=>generate('netlify',{directory:'dist\ncommand=evil'})));
