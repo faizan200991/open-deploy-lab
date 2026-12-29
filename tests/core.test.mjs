@@ -21,4 +21,23 @@ test('--json prints the same records as the text output', () => {
   }
 });
 test('--json prints an empty array without matches', () => assert.deepEqual(JSON.parse(cli('search', 'zzzz', '--json')), []));
+test('list --platform filters recipes case-insensitively', () => {
+  const out = cli('list', '--platform', 'render');
+  assert.match(out, /express-render/);
+  assert.match(out, /fastapi-render/);
+  assert.doesNotMatch(out, /nextjs-vercel/);
+  assert.deepEqual(JSON.parse(cli('list', '--platform=RENDER', '--json')).map((r) => r.id),
+    out.trim().split('\n').map((line) => line.split('\t')[0]));
+});
+test('list --platform accepts platform ids and reports no matches', () => {
+  assert.match(cli('list', '--platform', 'cloudflare-pages'), /astro-cloudflare/);
+  assert.match(cli('list', '--platform', 'Railway'), /No matches/);
+  assert.deepEqual(JSON.parse(cli('list', '--platform', 'Railway', '--json')), []);
+});
+test('list --platform rejects unknown platforms', () => {
+  const r = spawnSync('node', [`${root}bin/opendeploy.mjs`, 'list', '--platform', 'nope'], { encoding: 'utf8' });
+  assert.equal(r.status, 1);
+  assert.match(r.stderr, /Unknown platform "nope"/);
+  assert.match(r.stderr, /Render/);
+});
 test('unknown recipe fails', () => assert.equal(spawnSync('node', [`${root}bin/opendeploy.mjs`, 'recipe', 'nope']).status, 1));

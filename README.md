@@ -68,6 +68,7 @@ Each recipe contains source, installation and deployment instructions, reference
 
 ```sh
 node bin/opendeploy.mjs list
+node bin/opendeploy.mjs list --platform Render
 node bin/opendeploy.mjs search react
 node bin/opendeploy.mjs search react --json
 node bin/opendeploy.mjs recipe fastapi-render
