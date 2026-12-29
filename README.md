@@ -97,6 +97,16 @@ docs/          Documentation, screenshots and issue backlog
 
 [Architecture overview](docs/architecture/OVERVIEW.md). Static JSON endpoints are under `/api/v1/` after building. Set `SITE_URL` to a verified HTTPS origin during the production build to generate canonical URLs and sitemap.
 
+## Verify catalog downloads
+
+Each build writes `dist/SHA256SUMS.txt`, a SHA-256 manifest for every public JSON file and recipe ZIP archive. Download the manifest and the files it lists, preserving their paths relative to `dist`, then verify them from the directory containing the manifest:
+
+```sh
+sha256sum --check SHA256SUMS.txt
+```
+
+On macOS, use `shasum -a 256 -c SHA256SUMS.txt`. To regenerate the manifest and artifacts locally, run `npm run build`.
+
 ## Verification policy
 
 A local build is not a deployed cloud service. A passing schema validation is not proof that a claim is true. Statuses distinguish unverified, documentation checked, local verified, CI verified and live verified. Previous author-reported evidence is separately labeled. See [contribution rules](CONTRIBUTING.md) for evidence requirements.
