@@ -33,6 +33,8 @@ Copy a record from the appropriate `content/` folder. Use a unique slug and a re
 
 A verified recipe needs an evidence item matching the status, with type, date (`YYYY-MM-DD`), runtime, command and `result: "passed"`. CI/live claims also require an HTTPS reference. Include environment, dependency lock reference, commit, output and limitations when available. A build is not a runtime check. Redact secrets and private identifiers. Maintainers independently review evidence; schema validation is not proof.
 
+To validate explicit local evidence and produce a JSON report, create a JSON file with a `recipe` ID, `status: "local-verified"` and a non-empty `evidence` array, then run `npm run verify -- <report.json>`. Each evidence item must have `type: "local-verified"`, a real `YYYY-MM-DD` date, non-empty `runtime` and `command`, and `result: "passed"`. The utility reports the supplied command as evidence; it never executes it or updates catalog records.
+
 ## Pull requests
 
 Describe motivation, actual changes, commands run and results, skipped checks, references and screenshots for visual changes. Keep changes small. Do not add credentials, copied proprietary code, fake logs or artificial engagement. Follow the code of conduct and use private security reporting for vulnerabilities.
