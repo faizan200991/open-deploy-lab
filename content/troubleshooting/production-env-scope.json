@@ -1,0 +1,15 @@
+{
+  "id": "production-env-scope",
+  "title": "Preview and Production environment mismatch",
+  "message": "Illustrative only (not a captured log): Production API requests target the Preview API.",
+  "cause": "Preview and Production deployments can use different environment-variable values, so a production build may point to a different service than a preview build.",
+  "fix": "Set the variable in the intended deployment environment. For example, VITE_API_BASE_URL=https://api.example.com is a public, non-secret placeholder; VITE_ variables are included in client-side code and must never contain credentials. Create a new deployment or redeploy after changing a build-time variable so the build uses the updated value. Verify the API host without printing secret values.",
+  "reproduction": "Not reproduced in this repository. To reproduce in a Vercel project, configure different non-secret VITE_API_BASE_URL values for Preview and Production, deploy both, and compare which API host each deployment targets.",
+  "expected": "A new Production deployment targets the API host configured for Production; no secret values are exposed in logs or client code.",
+  "status": "unverified",
+  "officialDocumentation": [
+    "https://vercel.com/docs/environment-variables",
+    "https://vite.dev/guide/env-and-mode"
+  ],
+  "updated": "2026-12-29"
+}
