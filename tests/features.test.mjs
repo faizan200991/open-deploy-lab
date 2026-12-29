@@ -7,6 +7,7 @@ test('rejects traversal',()=>assert.throws(()=>safeFile(path.join(root,'recipes'
 test('rejects broken references',()=>{const x=load();x.recipes[0].relatedTroubleshooting=['does-not-exist'];assert.match(validate(x).join(),/unknown troubleshooting/)});
 test('rejects unknown platform',()=>{const x=load();x.recipes[0].platform='Unknown';assert.match(validate(x).join(),/unknown platform/)});
 test('rejects evidence without source for live claims',()=>{const x=load();x.recipes[0].verification={status:'live-verified',evidence:[{type:'live-verified',date:'2026-12-22',command:'smoke',runtime:'Node',result:'passed'}]};assert.match(validate(x).join(),/passing evidence/)});
+test('documents production environment scope mismatch without claiming reproduction',()=>{const r=d.troubleshooting.find(x=>x.id==='production-env-scope');assert.ok(r);assert.equal(r.status,'unverified');assert.match(r.message,/Illustrative only/);assert.match(r.reproduction,/Not reproduced/);assert.match(r.fix,/VITE_API_BASE_URL=https:\/\/api\.example\.com/);assert.match(r.fix,/redeploy/);assert.ok(r.officialDocumentation.some(url=>url==='https://vercel.com/docs/environment-variables'))});
 test('search handles multiple terms',()=>assert.ok(search(d.recipes,'React Vercel').some(r=>r.id==='react-vite-vercel')));
 test('search empty query returns catalog',()=>assert.equal(search(d.recipes,'  ').length,d.recipes.length));
 test('wizard matches static React',()=>assert.ok(recommend(d.recipes,{framework:'React',kind:'static'}).matches.some(r=>r.id==='react-vite-vercel')));
