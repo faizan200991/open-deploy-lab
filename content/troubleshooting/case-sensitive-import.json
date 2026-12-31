@@ -1,0 +1,14 @@
+{
+  "id": "case-sensitive-import",
+  "title": "Case-sensitive file path import failure",
+  "message": "Illustrative only (not a captured build log): TS2307: Cannot find module './utils/dateFormatter' or its corresponding type declarations.",
+  "cause": "The import path uses different letter casing than the file on disk. Case-insensitive filesystems may resolve the mismatch, while Linux's case-sensitive filesystem does not.",
+  "fix": "Match the import to the exact path tracked by Git. For example, if the file is src/utils/DateFormatter.ts, change import { formatDate } from './utils/dateFormatter' to import { formatDate } from './utils/DateFormatter'. In TypeScript projects, set forceConsistentCasingInFileNames to true to catch casing inconsistencies.",
+  "reproduction": "Not reproduced in this repository. Illustrative scenario: src/utils/DateFormatter.ts exists and src/App.ts imports ./utils/dateFormatter; that mismatch can go unnoticed on Windows and fail on Linux. The TS2307 text in message is illustrative, not captured.",
+  "expected": "With the import path matching the file's exact casing, module resolution succeeds on a case-sensitive filesystem.",
+  "status": "unverified",
+  "officialDocumentation": [
+    "https://www.typescriptlang.org/tsconfig/forceConsistentCasingInFileNames.html"
+  ],
+  "updated": "2026-12-31"
+}
